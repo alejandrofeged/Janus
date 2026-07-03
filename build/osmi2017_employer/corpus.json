@@ -1,0 +1,1672 @@
+[
+  {
+    "doc_id": "2017_employer_conversation_0002",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "The conversation went well, he too suffers mental illness... however, I was just fired for having a mental illness episode and not being about to get my work done."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0003",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Direct Manager and HR know because of medication. No real reactions"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0010",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I needed to discuss accommodations due to Autism and ADHD.  The conversation was with my boss and the inclusion officer. Conversation went well.  Agreed accommodations where never actually implemented."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0014",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "\"I suffer from extreme anxiety and ADD, and take medication for both. Sometimes this may effect my work performance, but I try hard for it to not be affected.\""
+  },
+  {
+    "doc_id": "2017_employer_conversation_0022",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have PTSD and am currently in the middle of a series of flashbacks brought on by stress at work and is negatively impacting my ability to preform my work duties.  I have recently shared my diagnosis and current issue with my flareups and have received support."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0023",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "On my second day of work, I had a breakdown and was unable to enter the building. My employer met me outside  and listened to my problems. Following our conversation he offered to let me work from home, which I did until a few weeks later when I was comfortable to come into the office."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0031",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I was blocking out some periods of time during work days as \"busy\" on my calendar. Sometimes, I would disappear for an hour and a half and show back up later. I always worked nights and weekends to make up for the missed time but the time in office was important to my manager.\n\nHe asked me what was going on and I told him I am in outpatient rehab. He was very accepting of it. He let me know he had gone through rehab himself and that I could trust him to make things comfortable. He kept his word.\n\nI am incredibly lucky."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0032",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I needed to take 3 weeks off due to major panic / anxiety disorder.  The HR manager was very understanding and said they make no differentiation between mental and physical illness."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0039",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "suffered from depression for a while - would ask direct supervisor for immediate leave on mornings where I felt especially bad, was not only approved but comforted each time"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0044",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "requested time off during intense workload to recover from burn-out. reaction was supportive, including approval of time off despite impact on projects."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0045",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "It was a simple here is my issue and I need a few days."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0046",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "\"I am not your therapist.\" (This happens any time I mention any symptom. I do my best not to, but at times it is impossible.)"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0051",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Talk over depression//anxiety and medication\n\nTook it well, shared even stories with me"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0052",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I am in the middle of a mental health crisis right now. I have taken a short leave, but have to go back Monday. I have not revealed much to my supervisor or HR, and am terrified to tell them, yet also very worried about how I will cope."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0058",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have been granted time off at short notice to deal with various crisises."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0062",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have GAD and have talked to my employer that I find change difficult - but have not really had any support with that."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0064",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "They approached me about the problem and suggested services.  But it felt like it was from the point of \"stop oversharing\"  take it offline."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0066",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "When I joined I got shipped to London for a couple of months and since I would be working there I thought it would be good to disclose my problems.\nMost of the response was good and the other was just wondering what a Panic Disorder actually is"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0072",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "My boss and I have spoken of some of my issues over the last five years, and he has been very accommodating with time off, etc. The reaction was sympathetic."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0073",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I was asked to confirm that I have anxiety disorder (based on actions and mannerisms) - my manager was understanding and supportive and we've set goals to help me handle that in the workplace."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0074",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Simply said my diagnosis. No actions have been taken to address my mental health issues"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0078",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "It was very hard to explain my depression and anxiety issues. My manager was also surprised and I felt although he was supportive but he couldn't find the right words to say, he wanted to close the conversation quickly. But he was trying to understand, so at the end I have to say it was beneficial."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0079",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "With my direct supervisor/manager. He was supportive and shared his own experience dealing with mental health. He checks in once in a while."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0085",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "applied for extra-leave because of mental disablity, was rejected at first"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0087",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "It didn't go well, I basically got fired."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0092",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've mentioned, in vague terms, that I'm having mental health issues when things have gotten particularly bad. This has been helpful in requesting more structure when I'm feeling unmoored as a result of my mental illness."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0100",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've had more than one conversation of this kind over my 7.5 years. Two spring to mind, both related to anxiety. In the first, a senior member took time away to have a private conversation about my concerns. I was mostly getting the thoughts my chest. I can't say whether any action was taken after than behind the scenes, but I didn't notice any obvious response. In the second, I took a few hours off of work for an anxiety attack. I received about the same response you might expect if suddenly stricken ill: sympathy, immediate acceptance, and understanding."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0108",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have been very up front about my mental health concerns with my manager. We hada talk recently about how they've been affecting my productivity. He's been very supportive and has offered to help any way he can, though I haven't come up with useful accommodations to ask for."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0110",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Had a prolonged period of intense anxiety. Immediately offered time off - took 2 weeks off. Came back on reduced duties agreed with my manager (I am a people manager myself). My manager covered off all my admin - sick, holiday, expenses etc so I could get back on my feet and focus on myself and my team. Manager was somewhat unsure of what to do but was really supportive."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0112",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "We discussed my depression and desire to find a therapist."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0113",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Very supportive, as my manager gave me advice on setting up a medical accommodation for my mental health disability."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0114",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I discussed my clinical depression and anxiety with my manager after he had made disparaging remarks about anxiety in a meeting. He was not very receptive to my feedback."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0119",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I spoke openly and clearly about depression with a prior manager at my current organization, but she is no longer here and I haven't spoken much about things outside of that"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0121",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I talked about depression pre-employment. I have also taken time off with stress due to changes in personal circumstances."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0138",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told my boss that I was having a mental breakdown from stress and anxiety in my life. He told me to take a day off."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0139",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have discussed my Tourette's with a couple of employers. I feel comfortable about talking about as long as don't ask for anything from them."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0140",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have spoken about past mental health episodes and found my supervisor supportive"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0144",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "My direct supervisor is also personal friend. They were very accepting of what I said and helpful in giving time off, adjusted work load, and encouragement to seek professional help."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0152",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "They were taken seriously and I felt understood but very little actual support was offered"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0155",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Most often, if I am in a position to have to talk about my mental health concerns with my employer, it is met with mostly apprehension because of a lack of knowledge about how they can support people with mental health issues."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0156",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I had a very close relationship with my boss and we were able to discuss all sorts of mental health and related issues. He was very supportive. However, I've never spoken with HR or other more official people."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0172",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Stress induced anxiety attacks and coping mechanisms, and they could relate and understand. Reduced workload and time off was enacted."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0181",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "After a particularly messy non-work situation, my direct supervisor encouraged me to see a therapist in the interest of avoiding depression/anxiety/stress related issues."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0193",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Discussed with peers and mentors/indirect managers"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0195",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Previous manager proactively brought it up after major upsetting news"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0200",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I'm clinically depressed and I see a therapist on the regular. They're cool with it. Sometimes when I get overwhelmed at work and need to take a break or a nap, they are also cool with it."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0202",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've mentioned that I sometimes have high-anxiety days where I don't get much done or talk to people. My lead just nodded and said something like \"happens to everyone, hope you feel better\"."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0218",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Because I have a family history of serious mental illness known to have a heritable component, I asked my manager to be alert during my performance reviews for signs of abnormal behavior. He responded that he is not a doctor and I should seek professional help if I have specific concerns, but that he would bear it in mind. No specific actions were taken."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0219",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I had to take time off when my mom got sick and then passed away from cancer. I subsequently had to take a 3-month mental health leave many months later when it was clear that my grief was not getting better. I was supported by my employer in both situations."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0221",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "My boyfriend took his life in March and I had many conversations with my manager and another manager. They looked for work-provided options to talk and groups in the area. They also gave me as much time off as I needed and were there whenever I needed to talk. I was also offered rides to work if I needed. They wanted me to take whatever time I needed to see doctors/counseling etc. They said work could wait, but my health couldn't. They also tried helping me feel less guilty for not having done more (I knew he was depressed, but not this badly and the more depressed he was, the more I was.)"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0233",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I say vague things like \"it's been a difficult time in my life\" or \"my home life isn't great right now\"/"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0244",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Discussed depression over senior leader decisions which impacted my job and my team; was not recieved well."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0249",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I was in the process of adjusting my anti-depressant and it was causing me to doze off at my desk.  I had a conversation to explain what was going on and that it should be temporary"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0253",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I brought up stress factors. We tried to come up with ways to reduce stress. It is a work in progress."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0255",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "That I had a psychotic episode, needed some time off and after that, wanted a phased return back to work.  Talked through some of the medical history and the next steps with the mental health care team that I am seeing."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0257",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "When suffering from depression, was helped to identify that I may have an issue greater than just 'feeling down'. Pointers provided to where I could get independent and confidential assistance under employee program and time off."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0263",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "No thank you. They were welcoming though."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0264",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Basically it was a request to take a day off to deal with some stressful issues. My employer was open & accomodating."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0271",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "We've discussed anxiety and, to a lesser degree, depression.  We've also discussed (at length) burn out and managing the mental toll of the job."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0272",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "We discussed that I would be having extra meetings and appointments with therapists and that I needed to alter my schedule. In general I was shown empathy and compassion about getting adjusted and if there was something wrong with the environment or it was a more personal illness."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0274",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "not sure what 'employer' means but we talk about mental health concerns with folks on our team. i talk to my 'supervisor' about my mental health and others as appropriate."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0275",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I suffer from anxiety and depression. This has lead me to take time off work. My employer has been very accomidating"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0276",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Expressed that I needed counseling, scheduled appointment with on site counselor."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0278",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I talked about how the work conditions were triggering some unwelcome thoughts and feelings related to my PTSD"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0284",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Stress level went up a lot and then my boss wanted to put me on a new project for several months. I said I am not able to do that because I can barely work at that moment. He said he doesn't think I have a stressful job. In the end, I got 2 weeks of vacation before the new project started."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0292",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I asked for time off due to a stressful incident that occurred outside of work.  My supervisor was supportive and offered help as well as solutions."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0296",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "i have been able to work from home on days when my mental health is bad, and my boss regularly asks if there is anything else she can do"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0299",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I shared simply that I have difficulties with mood from time to time; that things are well managed in multiple ways but that sometimes I find I need additional help. That help may require me to take a day off to work with a specialist."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0310",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I let them know about my mental health condition so that they could be appropriately prepared should anything happen."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0311",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I had to take a personal day to deal with stress and grief. It wasn't following anything in particular, so I felt a little awkward but she was very understanding and urged me to take the time I needed."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0318",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "There have been several, mostly just- I have been depressed and needed time to rest."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0319",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I let my supervisor know I was starting an SSRI."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0320",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I suffered from depression and anxiety last year due to a number of circumstances, and needed both to take a week from work, as well as recurring time for visits to my therapist. My supervisor had no problems with this, and checked in with me from time to time over the next few months to see how things were going for me."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0330",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Was going through a particularly tough spell not long after I started in the job and got extremely irritable to the point it was noticed by others.  A day or two later I took my manager to the side and told him what had been happening and that I suffer from depression and anxiety.  My managers reactions were somewhat of disbelief, he said that until that incident (which he put down to just having a couple of bad days with tough deadlines) he never would have thought I suffered from mental health issues as I'm usually very upbeat in the office.  Was told to not feel it's something I need to hide away and that if I ever needed time to myself that it would be arranged."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0331",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Talking about suffering with psychosis, employer was fully supportive and encouraged time off."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0333",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "We talked about the status and the combination of my private and professional live. The things that happen en how we suspect that it will change"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0335",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "It was  about an Asperger's test but in the context of my divorce"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0344",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "General discussion about mental health. No specifics about how it translates in the work place."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0350",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "A medical issue which hand metal health implications, told me to take the time i need to sort myself out."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0351",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Discussed issue(s) that I needed support with, options were presented and understanding reached that I needed to be located in a certain place for continued appointments so travel was limited and projects assigned with that in mind."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0364",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have discussed grief related to the terminal illness of a parent, and have been very well-supported, including having the ability to take hours, days, or weeks off from work if necessary."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0368",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "We only have an HDHP and I find it difficult to justify therapy and mental healthcare when I will otherwise come nowhere near my deductible. Only preventive care is covered before the deductible. After the deductible everything is covered 100%. I would rather sign up for a PPO, because even if premiums are higher, it's a commitment to my mental wellness for the year and I don't have to decide if I'm worth it on a weekly basis. I also felt we weren't doing enough to promote mental wellness, especially bc the company prides itself on being a great place to work with tons of benefits. I addressed it with them in summer 2015. No action was taken for the 2016 or 2017 plan year. But for 2018 they are offering a PPO and an interest-free loan for low earners who are concerned with cash flow for the HDHP plan."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0370",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I am the boss, so it’s hard to answer this question. I’ve talked about my own mental health with reports, and they with me."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0379",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I was depressed and feeling anxiety due to work stress. My manager suggested that I should seek help and take three week off (paid) and return whenever I feel better."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0383",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I discussed emotional issues with ,y manager which lead to talking with the medical leave department about my mental health diagnosis. This lead to an intermittent leave."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0395",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "in discussions about a performance improvement plan i am about to be put on following annual review i brought it up as a challenge i am facing in my work performance that i believe to have contributed to its um... bad-ness? response was to encourage me to seek accommodations if needed and to make sure i was declared as having a disability in our hr system"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0396",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "We regularly speak openly in the workplace about mental needs we may have at the time, and it is never treated as anything unusual, invalid, or dangerous."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0404",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I’ve been talking about taking behavioral therapy and issues around that and why I needed it"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0405",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I shared that I have PTSD as a result of my service in the Army, and my manager at the time was not only empathetic, but shared his diagnosis of generalized anxiety disorder and how he manages it."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0406",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told them I was burnt out and needed to quit. They said okay and wished me the best."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0408",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I can't describe it but my employer listen to me and understand me"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0409",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I described the anxiety and stress I was feeling. My supervisor tried to help me put it into context and offered more frequent meetings. He encouraged me to see a therapist if I felt it would help me."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0425",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Mention of impact on my mental health in very general terms during some tough events (in the past)"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0428",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I had a candid conversation about a situation prompting me to seek medical advice, and my subsequent diagnosis of Generalised Anxiety Disorder. My line manager, and friend, was very supportive and understanding, thanking me for trusting him and my employer with the information. It was very easy for me to take some time off to adjust, and return to work. I agreed to keep my line manager apprised if I’m having an off day. I’ve been very open about my condition, and his has been reciprocated by my colleagues who are all very understanding and accommodating."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0429",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told my manager that I was seeing an employer-provided therapist (employee assistance program)"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0430",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Felt burned out and overwhelmed. We stepped back and talked about what things could be pushed off, delegated, etc. We talked about taking some PTO. We talked about taking a few slow days and working, but offline."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0433",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Mild discussions about mental illness-related burnout. I did not go into great detail about the mental illness and was not asked to. My employer was understanding and allowed me to make work arrangement changes that I thought were necessary, including changing teams and altering workload."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0438",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "initiated by them, because of someone else who told some informations, it was hard, they didn't understood anything, basically asked to \"get better\"..."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0443",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told them I had ADHD, and that my productivity writing code lasts for the ~6 hours after I take my medication. We try to schedule meetings in the morning so I can take my medication afterward and get the most code out of my afternoon."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0449",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I said I was under heavy stress and he asked why and what prompted it. And I explained and said I would not be as prompt in email responses and he understood and said no problem"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0452",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "When I was diagnosed with depression, I mentioned it to my manager and to a few close coworkers. Reactions were positive. I'm now preparing for a longer leave of absence to cope with burn-out and they've been \"semi-helpful\" in the sense that we don't have a MH specific policy, but they're doing whatever they can to make that fit within our more generic disability leave policy."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0459",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I discussed how my depression might affect my performance and they told me to focus on getting better without worrying about performance"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0461",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "During my interview I told the CEO about my anxiety and depression, and he said he appreciated my candour and also they still hired me"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0463",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "General diagnosis, some requested coping strategies (no sudden meetings w/o agendas, etc). They were very supportive, had their own issues to share in a limited way"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0467",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told them during my interview stage that I was a disabled veteran with a VA rating of 50% for PTSD/Depression/Anxiety. They asked if I needed special considerations, to which I replied \"Not now, but we'll need to leave that option open.\" They were OK with that. I've been there for two years as of this week. It's not come up since."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0468",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Discussed therapy to deal with brain surgery recovery. He said do what I need to do and take the time to do it."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0469",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told them how my ADD affected my work, the challenges it presented, the things I'm working on to cope better."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0473",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told my employer about my trouble focusing and my diagnosis of anxiety and ADD. He was very understanding, and did not press the issue allowing me to open up as much so wanted. He really made me feel comfortable talking with him."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0474",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've taken leave for depression and anxiety."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0476",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've mentioned how I had a lot of anxiety with some life changes and was encouraged to take time off as needed to get not-work stuff done."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0478",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "All reactions were positive and supportive. Employer readily provides mental health leave, as needed."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0483",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've discussed both my depression and anxiety with my boss. He is kind and supportive, does not pry or ask inappropriate questions (e.g. I can share as much as I want to but don't feel compelled to share more), and doesn't try to \"fix\" the problem for me. He and the company accommodate my needs with remote work flexibility, ability to use sick time for mental health reasons, paid \"emergency leave\" available for mental health crises, etc."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0486",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "My depression and anxiety make it hard for me at times to deal with certain workplace situations.  I spoke with my direct supervisor to let him know the situation I was in.  He responded positively asked how he could help.   He made it easy for me to make all appointments with my therapist whether that meant I have to arrive late or leave work early."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0487",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Once I established a healthy relationship with my immediate manager, I was able to sense that they themselves had dealt with mental health issues of their own in the past and thus were sensitive and very supportive in helping me manage and navigate my own struggle insofar as it pertained to the professional working environment."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0488",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "On numerous occasions I have been unable to complete tasks in the time expected because of depression or dysphoria related problems. In all cases I've been granted as much time as needed to complete the tasks when I was able to."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0500",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Issues of availability and work consistency with bipolar disorder; supervisors generally willing to help and work with me"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0501",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Last year I was dealing with an active episode of depression.  Nothing was getting done because I couldn't focus.  My anxiety was going crazy because I felt like I was letting everyone down, and that was making it harder and harder to come into the office.  Earlier in the year, a new 'no working from home' policy was brought in by the company owner, and so I felt like I had to stay and keep trying, despite not getting any progress made.  Eventually after discussing a plan of attack with my project manager, I met with HR and requested a few accommodations.  Specifically, a little more flexibility in hours and location of work.  If my anxiety was making working from the office impossible, I wanted to be able to go home, regroup for a couple hours, and make up that time later in the day / week.  HR and my manager were understanding and allowed this to occur.  There was a little followup from time to time just to ensure things weren't getting worse and that I wasn't taking advantage of the situation. Additionally, between the Project Manager and my manager, we ensured there weren't too many tickets assigned in my backlog as well, to reduce the sense of an unending series of tasks piling up."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0502",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I raised the issue in case I have a relapse. They were supportive and assured me I can take the time I need for my health."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0514",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I was given the option to speak to someone who they paid to help me."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0524",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've just mentioned that I have anxiety issues and depression, and I take medication for it. Nothing really in-depth"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0539",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "My immediate supervisor knows and has been supportive and attentive. He doesn't always understand but he always believes me. He has made several requests on my behalf for accommodations that have been ignored across the board. Because of that, I do not feel comfortable talking about it with anyone higher than he is.\nThere have also been times when our department manager has called me out publicly (to the team) for having \"problems\" with noise/etc and made a big deal about arranging"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0540",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I explained that one of the goals set for me for the coming year (creating a training that involved a great deal of public speaking), created a lot of anxiety for me, and that in fact, I had been struggling with my anxiety for about six months prior to this conversation. My manager was incredibly understanding, and offered me the option to pause any conversations about my professional growth until I was ready to have them. in short, she allowed me to make the decision to \"lean out\" rather than \"lean in\" without any fear of repercussion so I could focus on my mental health, and then return to conversations about how to grow professionally once I decided I was ready."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0542",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I discussed my scheduling with my manager to account for time needed for regular mental health care appointments. My manager was very open and accommodating to the discussion and time needed out of the normal work day."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0543",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "During a 1:1 I said that I had been increasingly anxious and disclosed that I have been diagnosed with panic disorder, and my boss was very supportive, pointed me toward our EAP and said that I was welcome to take time off whenever I wanted/needed."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0546",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Employer appeared understanding and accepted that there was a genuine medical issue"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0550",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Mostly just discussed that I had started going to therapy with my direct manager.  He was supportive.  I am allowed to take time to go to the psychologist every week."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0554",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told my manager I was seeing a mental health professional and would be needing time off and extra work from home days for that. They said that was fine and to let them know if I needed anything else."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0555",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "i mention that i regularly see a therapist"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0560",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I mentioned that I had a lot of anxiety in my life during a 1 on 1, and my manager suggested that I start seeing a therapist. During the 1 on 1, she talked about how beneficial it was for her to have a therapist, and how it might help me. She forwarded me a link to a recommended office in my neighborhood after the meeting."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0563",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "They were very receptive and we were able to work together to find a balance to relieved some of the pressure of the job and reduce my anxiety."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0571",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have had various conversations and all have been a positive experience."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0574",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Briefly mentioned an anxiety diagnosis with my manager who was understanding, but have not had a formal conversation with the company"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0576",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have BP II and GAD. I’ve been on medical leave twice due to mental health related issues and regularly miss work for the same reasons. So, they are in the now and work with me to accommodate my illnesses."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0577",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've been given slack in the past for anxiety/depression issues and didn't feel like I was penalized for it."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0582",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I was having a hard time with my depression/anxiety issues and requested some time off to try to deal with it. My employer (represented by my supervisor) was very understanding and granted my request."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0583",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Spoke about issues I has having keeping up with work, they were sympathetic but couldn't offer any solutions"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0584",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "reasonable accomodations for my schizoaffective disorder"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0595",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "talked with my boss on some issues i had personally. he was very supportive and helped a lot"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0597",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "discussed my anxiety and medication and how it had effects on my performance on occasion"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0598",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I was hospitalized for depression and had to take time off of work. My employer was empathetic and asked if there was anything he or the company could do to help my recovery."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0601",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've had a couple occasions where I've had to bail for the day due to epic panic attacks, told my boss, and been told \"ok, feel better\".  I've felt comfortable casually making comments like \"there is not enough ativan in the world right now\"."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0603",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have had a conversation stone my previous burnout and issues related to my confidence and self esteem with a life coach hired by my employer. They have been very supportive about it."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0611",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've spoken about past issues and that i see a therapist ongoing"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0612",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've offhandedly mentioned having anxiety and they generally say \"I would have never guessed, you do so well\" and that ends the conversation."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0614",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I gave a talk (to a tech audience) about anxiety recently, and in an after-work conversation with the Sr director of my org, I brought it up. He was curious about the content of my talk, so I summarized it. We had a nice neutral conversation about techniques for relieving anxiety and promoting mindfulness."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0615",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Asked to be demoted to an individual contributor from a management position due to stress causing panic attacks."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0625",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Stress/depression, as a result they were understanding and lowered my workload for a period of time"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0629",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've talked with my direct supervisor when dealing with depressive episodes so that he is aware of how it may affect my work."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0635",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I don't have a problem discussing my ADHD, depression or my medication with anyone. I actually have a conference talk about ADHD :)"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0656",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Was told to take as much time off as needed, when needed, and to treat it like a physical illness that you would take time off for."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0663",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Just a mention of it, anxiety and ADD, when I was overwhelmed"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0666",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "mentioned stresses with immediate supervisor who advised to take a break and get some rest"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0677",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "We discussed how bipolar disorder is a barrier to me doing consistently high quality work, and made plans for who to communicate with if I need some momentary help with my responsibilities."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0684",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Was just an FYI that I've been going through a foggy phase.  Wasn't a big deal at all and my boss asked what he could do to help.  He's been there, too."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0696",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told my boss that I would need to be taking more time off to see a therapist and psychologist on a regular basis. My boss said fine, I don't need any details."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0705",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Describing states of stress and situations that trigger those states"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0707",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I told my boss that I was really having a hard time with all the stress and he told me to calm down because we aren't saving lives."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0712",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've had several discussions about incredibly traumatic tragedy that struck my family. I was offered support, to include time off."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0713",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "When the company was small, it was easy, and they dealt with it well. Now that there is middle management, they don't handle it well at all.\n\nRecently talked about taking a handful of days \"off\" because my depression was coming back. Manager threatened to put me on a performance improvement plan. Manager has implied more than once the mental illness doesn't exist."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0718",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I have casually mentioned that I have OCD. There was no real discussion surrounding this."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0720",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "discussed with my manager that one of my directs seemed to be struggling with mental health, they had me make a breakdown of 1. our mental health benefits and 2. covered providers within walking distance of our office and distribute it to our entire team (to make them not feel singled out) but then i was able to follow up with them in our next one on one"
+  },
+  {
+    "doc_id": "2017_employer_conversation_0726",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I mentioned a major, debilitating panic attack I had at work one day, and they expressed sympathy, though nothing else was done."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0737",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I am required to report about undergoing therapy or use of psychoactive drugs as a result of my clearance. It was seen as no big deal."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0746",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "I've made it known that I suffer from depression and anxiety. There are other issues I have not gone into."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0749",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "They were understanding and shared that they too had a similar mental health issue."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0752",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "Discussed med issues, ADHD. Response was positive."
+  },
+  {
+    "doc_id": "2017_employer_conversation_0754",
+    "source": "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)",
+    "license": "CC BY-SA 4.0",
+    "consent_status": "public_release_ccbysa",
+    "anonymization_notes": "OSMI pre-anonymised; automated PII scan applied at ingest",
+    "field_id": "employer_conversation",
+    "prompt": "Describe the conversation you had with your employer about your mental health, including their reactions and what actions were taken to address your mental health issue/questions.",
+    "text": "talked about burn out and results of that."
+  }
+]

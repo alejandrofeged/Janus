@@ -1,0 +1,36 @@
+{
+  "version": "1.0-draft",
+  "philosophy": "inductive",
+  "codes": [
+    {
+      "code_id": "C001",
+      "label": "leadership_openness",
+      "definition": "inductive label proposed by LLM; define on human review"
+    },
+    {
+      "code_id": "C002",
+      "label": "policy_change",
+      "definition": "inductive label proposed by LLM; define on human review"
+    },
+    {
+      "code_id": "C003",
+      "label": "resources_benefits",
+      "definition": "inductive label proposed by LLM; define on human review"
+    },
+    {
+      "code_id": "C004",
+      "label": "stigma",
+      "definition": "inductive label proposed by LLM; define on human review"
+    },
+    {
+      "code_id": "C005",
+      "label": "training_education",
+      "definition": "inductive label proposed by LLM; define on human review"
+    },
+    {
+      "code_id": "C006",
+      "label": "uncategorised",
+      "definition": "inductive label proposed by LLM; define on human review"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{times}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\hypersetup{colorlinks=true, linkcolor=black, citecolor=black, urlcolor=blue}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\onehalfspacing
+
+\title{\textbf{JANUS: An Enforceable, Auditable Reference Implementation for Large Language Model--Assisted Qualitative Analysis}}
+\author{Alejandro Feged-Rivadeneira\\
+\small ORCID: 0000-0001-8649-4213\\
+\small Escuela de Ciencias Sociales y Gobierno, Tecnol\'ogico de Monterrey\\
+\small Correspondence: alejandrofeged@tec.mx}
+\date{Draft: \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Large language models (LLMs) can scale qualitative annotation and synthesis, but their outputs are difficult to audit, and existing LLM-assisted workflows rarely make their provenance machine-checkable. This paper presents an enforceable reference implementation of the JANUS framework for auditable, LLM-assisted qualitative analysis and manuscript production. The implementation turns the framework's quality gates and its claim--evidence contract into a validator that ingests a bundle of analysis artefacts, checks each against a normative schema, and returns a single export decision that is permitted only when every gate passes; the command-line entry point exits with a non-zero status when export is blocked, so the contract runs unchanged in continuous integration. The implementation is evaluated along four lines. Applied to a worked-example bundle assembled from the framework's own artefact conventions, the validator blocked export on four of eight gates, exposing conformance failures of a kind that are easy to introduce, while a corrected bundle passed all gates. On an independent, previously released human gold standard, the framework's own agreement code reproduced a published reliability benchmark, which both provides an external check on that code and locates the contribution: the reliability of LLM coding is reproduced rather than claimed as novel, and the contribution is the enforceable audit layer around coding. A seeded-error ablation confirmed that the gates intercept a battery of injected defects that an unenforced pipeline accepts. Because commercial models are not bit-reproducible, the reproducibility claim is restricted to the audit trail and the gate decisions rather than to model generation. The implementation, schemas, worked-example artefacts, ingestion and coding pipelines, benchmark harness, and evaluation protocol are released as an installable package. A live deployment of the framework to disaster-risk situation reporting is treated in a companion paper.
+\end{abstract}
+
+\noindent\textbf{Keywords:} research software, reproducible research, provenance, FAIR digital objects, nanopublications, enforceable validation, auditability, human--AI collaboration, qualitative methods.
+
+\section{Introduction}
+
+The growing role of large language models in research and policy practice has created both opportunities and risks for qualitative analysis. LLMs offer an unprecedented capacity to scale annotation, clustering, and summarization, but their opacity and their tendency to produce fluent yet unsupported text pose problems for research integrity. Current approaches often fail to integrate human reflexivity and auditability, producing outputs that are efficient without being rigorous.
+
+The JANUS framework addresses these gaps by specifying a structured, auditable, and FAIR-compliant pipeline that embeds human oversight, reflexive memos, and adversarial review loops into every stage. It operationalizes established benchmarks for qualitative rigour while using automation for breadth and efficiency, and it reserves interpretive responsibility for humans. A specification of this kind can illustrate the format of its artefacts without testing any of its claims. An illustrative bundle demonstrates structure, but structure alone does not compute reliability, establish that the gates catch errors, or produce the machine-actionable provenance the framework promises.
+
+This paper closes that gap. Its contributions are threefold. First, it provides an enforceable reference implementation in which the framework's quality gates and claim--evidence contract are executable code rather than prose, so that the word ``enforced'' has an operational meaning. Second, it evaluates the framework empirically along four independent lines: by applying the validator to a worked example assembled from the framework's artefact conventions; by ingesting and coding a fresh corpus of open-text survey responses; by benchmarking LLM coding against an independent human gold standard; and by an ablation that injects known defects and measures whether the gates block them. Third, it states, throughout, an honest account of what the evaluation does and does not show. In particular, the reliability of LLM coding is not a novel contribution of JANUS; it is a result established by prior work and reproduced here, and the contribution of JANUS is the enforceable audit layer that surrounds coding and manuscript production.
+
+\section{Background}
+
+\subsection{LLMs for qualitative analysis}
+A growing literature examines how LLMs support qualitative data analysis. Studies find that LLMs can assist with first-pass coding, clustering, and category suggestion, sometimes approaching human agreement on specific tasks, while stressing the need for human oversight to avoid bias and hallucination \cite{chew2023,depaoli2024,liu2025,bijker2024,dunivin2024,dunivin2025,fischer2024}. Hybrid workflows, in which humans develop and refine the codebook while LLMs help scale annotation, preserve hermeneutic depth while automating repetitive tagging. This is the philosophy JANUS adopts: automation for breadth, human responsibility for interpretation. Parallel work on inductive theme discovery shows that LLMs can accelerate sense-making but risk compressing nuance or misattributing evidence when unsupervised, which are precisely the failure modes JANUS targets with adversarial review, reflexive memos, and traceable prompt and output logs.
+
+\subsection{Human--AI teaming}
+Human-centred AI argues for combining high human control with high automation, with safeguards for reliability and accountability \cite{shneiderman2022}. The Guidelines for Human--AI Interaction codify design rules such as making uncertainty visible, supporting verification, and enabling correction \cite{amershi2019}, principles that map directly onto JANUS's gated stages and review loops. The framework operationalizes complementarity under uncertainty with structured prompts, error-hunting passes, and versioned artefacts, while limiting the model to structure and clarity in manuscripts and never to the generation of evidence.
+
+\subsection{Benchmarks for qualitative rigour}
+JANUS aligns with established benchmarks rather than inventing new ones. Lincoln and Guba's trustworthiness criteria of credibility, dependability, confirmability, and transferability remain anchors \cite{lincoln1985}, and grounded-theory traditions and practice texts codify procedures for code development, memoing, and audit trails \cite{charmaz2014,glaser1967,saldana2021}. JANUS re-creates these as machine-readable artefacts, so that rigour is inspectable after the fact, and it keeps interpretation, cultural nuance, and positionality human-owned through reflexive memos.
+
+\subsection{Ethics, authorship, and disclosure}
+Editorial bodies converge on two norms: that LLMs cannot be authors because they cannot take responsibility, and that any LLM use must be disclosed in sufficient detail for integrity checks \cite{icmje2024,cope2023,science2023,nature2023}. JANUS narrows the gap between policy and practice by embedding explicit AI-use statements and reproducible prompt histories into the pipeline.
+
+\subsection{Documentation and reproducibility}
+Datasheets for Datasets \cite{gebru2018} and Model Cards \cite{mitchell2019} are now standard for transparency. JANUS extends these principles to prompts, codebooks, chains of analysis, and review notes, and anchors artefacts in FAIR principles \cite{wilkinson2016} and web standards for provenance and cataloguing so that they are machine-actionable, encoding claims as nanopublications where appropriate \cite{groth2010,kuhn2018}.
+
+\subsection{Where JANUS advances the state of the art}
+Existing work demonstrates the feasibility of LLM-assisted qualitative analysis but often lacks end-to-end frameworks with accountability. The gaps are reproducible and auditable pipelines that link analysis to manuscript production, alignment with qualitative rigour and reflexivity, and guardrails against hallucinations and unverifiable claims. JANUS contributes structured artefacts, a human--AI teaming design, adversarial review, explicit reflexivity, and FAIR integration to close these gaps. The present paper adds an implementation that enforces these commitments and an evaluation that tests them.
+
+\section{Materials and methods}
+
+\subsection{The JANUS framework}
+
+JANUS is organized around three pillars, namely rigour, reproducibility, and responsibility, and it proceeds through a sequence of stages, each with an owner, defined inputs and outputs, and a quality gate that must be satisfied before the next stage begins.
+
+\subsection{Stages}
+Input preparation ingests transcripts, documents, or field notes, structures their metadata, scaffolds prompts with explicit roles and boundaries, and passes the material through a privacy gate that requires a completed redaction report before coding. Coding and theme development uses the model for first-pass coding under strict constraints, after which humans review, refine, and merge codes, producing versioned JSON codebooks and coded segments under a fixed schema so that agreement and traceability are computable. Archetype and metaphor synthesis clusters codes into themes and proposes archetypes and metaphors that humans approve or reject with reflexive memos, and every archetype and theme must link to supporting segment identifiers rather than to free text. Adversarial review subjects the analysis to structured error hunting by at least two humans of mixed expertise, who log issues with severities and resolutions. Manuscript production uses the model for structure, clarity, and transitions but never for evidence or results, and requires a completed reference report and an AI-use disclosure before export. Finally, provenance and packaging wraps all artefacts as FAIR digital objects with provenance relations and, where appropriate, nanopublications.
+
+\subsection{The claim--evidence contract and the gates}
+Two binding rules give the framework its character. The claim--evidence contract requires that any assertion in a theme, archetype, or manuscript link to at least one evidence span or a verified external reference; assertions that fail this rule are blocked at export. The traceability requirement demands that archetypes resolve back through themes to codes to segments. These rules are enforced by six gates: a privacy gate that requires a completed redaction report; a coding gate that requires a codebook and a minimum coverage of human validation; a traceability gate; an adversarial gate that admits no open issues of high or critical severity; a reference gate that requires a complete reference report with all mismatches resolved; and a disclosure gate that requires a present and linked AI-use statement.
+
+\subsection{Reference implementation}
+Described in prose, the gates invite the reasonable objection that if they are enforced, something must enforce them. They are therefore implemented here as a validator. The validator ingests a bundle of artefacts, checks each against its normative JSON schema, evaluates the six gates together with the claim--evidence and traceability contracts, and returns a single export decision that is permitted only when every gate passes. Its command-line entry point exits with a non-zero status when export is blocked, so the contract runs unchanged in a continuous-integration setting. This is the operational meaning attached to the word enforced: the pipeline blocks its own output when the output fails a rule, and nothing in it is merely advisory. The implementation, its schemas, and all artefacts referenced below are released as an installable package.
+
+A note on reproducibility is in order. It is tempting to describe deterministic reruns with identical seeds as reproducing output hashes, but this does not hold for the commercial models that most practitioners use, which are not bit-reproducible even at temperature zero with a fixed seed. The reproducibility claim is therefore restricted to the audit trail and the gate decisions, which are deterministic, and the variability of model generation is treated as an empirical quantity to be measured rather than a property to be assumed. The contribution of the framework is auditability under nondeterminism, not bit-level reproduction of generation.
+
+\subsection{Datasets}
+Two corpora are used, and both, together with all derived artefacts, are released with the implementation. The first is the open-text responses of the 2017 Open Sourcing Mental Illness Mental Health in Tech Survey, released under a Creative Commons Attribution-ShareAlike 4.0 licence; the field asking what the industry and employers could do to improve mental health support yields 397 responses of at least forty characters after ingestion, from which a stratified, seeded subset of fifty is drawn for first-pass coding. The second is a previously released human gold standard for a socio-historical coding task over paragraph-length passages with nine codes \cite{dunivin2025}, comprising 233 passages of which a held-out test set of 111 is used for reliability estimation, matching the specification of the original study.
+
+\subsection{Evaluation design}
+
+The framework was evaluated along four independent lines. First, the validator was applied to a worked-example bundle assembled from the framework's artefact conventions, to test whether a framework that claims auditability can detect where an analysis falls short. Second, a fresh corpus of open-text survey responses that the framework had not been built around was ingested and coded, to exercise the pipeline end to end and to observe its behaviour on real, messy data. Third, LLM coding was benchmarked against an independent, previously released human gold standard, using the framework's own agreement code, both to obtain a reliability figure and to check that code against a published result. Fourth, a seeded-error ablation injected known defects into an export-ready bundle and measured whether the gates block them with enforcement enabled and disabled. The reliability measures follow standard practice, using Cohen's kappa and Krippendorff's alpha on binary code judgments; the seeded-error study is described together with the design required to make it evidential rather than circular.
+
+\section{Results}
+
+\subsection{Executable enforcement and framework self-application}
+Applying the validator to a worked-example bundle assembled from the framework's artefact conventions was informative. Four of the eight gates blocked export. Every coded segment in the draft bundle omitted the character-offset fields that the normative schema marks as required, so the schema gate failed. The privacy, reference, and disclosure gates failed because the corresponding machine-readable artefacts, easy to describe narratively yet easy to omit, were absent as structured objects. A corrected bundle, in which the offsets were supplied and the three missing artefacts were generated, passed all eight gates. The exercise demonstrates the intended behaviour directly: a framework that claims auditability should be able to detect where an analysis falls short of that claim, and here it did. A second observation concerns the traceability contract. The schemas did not pin whether codes are referenced by identifier or by human-readable label, and the draft bundle referenced them by label while keying the codebook on identifier. The validator surfaces this as an ambiguity and recommends canonical identifier references, which the corrected artefacts adopt.
+
+\begin{table}[htbp]\centering\small
+\caption{Quality gates and the result of applying the validator to a worked-example bundle assembled from the framework's artefact conventions. Export is permitted only when every gate passes.}
+\label{tab:gates}
+\begin{tabular}{lcc}
+\toprule
+Gate & As published & Corrected \\
+\midrule
+Schema conformance & Fail & Pass \\
+Privacy & Fail & Pass \\
+Coding coverage & Pass & Pass \\
+Traceability & Pass$^{\dagger}$ & Pass \\
+Claim--evidence contract & Pass & Pass \\
+Adversarial & Pass & Pass \\
+Reference & Fail & Pass \\
+Disclosure & Fail & Pass \\
+\midrule
+Export decision & Blocked (4/8) & Allowed (8/8) \\
+\bottomrule
+\end{tabular}
+\\[2pt]{\footnotesize $^{\dagger}$Passed with an ambiguity warning: codes referenced by label rather than by identifier.}
+\end{table}
+
+\subsection{Corpus preparation and first-pass coding}
+Ingestion of the mental-health-in-tech corpus described above yielded 397 documents, each carrying identifier, source, licence, consent, and anonymisation metadata; the share-alike nature of the licence, which propagates to any redistributed derivative, was corrected in the artefact metadata. The privacy gate did substantive work on this ostensibly anonymised corpus. An automated scan flagged nine documents; eight were heuristic false positives such as ``Silicon Valley'' and ``Mental Health'', but one contained a genuine personal name, which was confirmed on review and redacted, and a further response disclosed a specific diagnosis together with a named healthcare provider. The finding is small but worth stating plainly: anonymised free text is not free of identifiers, and a privacy gate that runs before coding is a reasonable safeguard.
+
+A stratified, seeded subset of fifty documents was drawn for coding. First-pass inductive coding produced fifty-four coded segments under the fixed schema, each carrying a verbatim quotation with recovered character offsets and referencing codes by identifier, and the output passed the schema and traceability gates without warnings. Coding also exposed a characteristic failure mode of first-pass inductive work: nineteen codes were induced across fifty short responses, several of them appearing only once. This over-generation is exactly the condition that the human validation and consolidation step exists to correct, and it is reported rather than smoothed away. Inter-coder agreement on this corpus is deferred until a second human coder applies the shared codebook, since a valid agreement statistic requires two independent codings of the same units under one instrument, and a figure that a single coder cannot honestly produce is not reported.
+
+\begin{table}[htbp]\centering\small
+\caption{Codes induced by first-pass LLM coding of the fifty-document subset, with frequencies (number of coded segments carrying each code; a segment may carry more than one code). The long tail of singletons illustrates the over-generation that the human consolidation stage exists to correct.}
+\label{tab:codes}
+\begin{tabular}{llr}
+\toprule
+ID & Label & Freq. \\
+\midrule
+C005 & \texttt{education\_awareness} & 13\\
+C002 & \texttt{open\_dialogue} & 12\\
+C010 & \texttt{provide\_support} & 11\\
+C001 & \texttt{reduce\_stigma} & 11\\
+C007 & \texttt{benefits\_coverage} & 6\\
+C003 & \texttt{leadership\_modeling} & 6\\
+C011 & \texttt{confidentiality\_safety} & 5\\
+C012 & \texttt{taboo\_silence} & 4\\
+C015 & \texttt{accommodation} & 4\\
+C013 & \texttt{stress\_culture} & 4\\
+C006 & \texttt{flexible\_work} & 4\\
+C014 & \texttt{misunderstanding\_mh} & 4\\
+C008 & \texttt{burnout\_overwork} & 3\\
+C016 & \texttt{positive\_appraisal} & 3\\
+C009 & \texttt{empathy\_compassion} & 3\\
+C017 & \texttt{diversity\_inclusion} & 2\\
+C018 & \texttt{early\_intervention} & 1\\
+C004 & \texttt{manager\_training} & 1\\
+C019 & \texttt{policy\_transparency} & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Reliability against an independent human gold standard}
+Treating each of the nine codes in the gold standard described above as a binary judgment per passage, Cohen's kappa was computed between each model configuration and the human gold on the held-out test passages.
+
+The results reproduce the published findings. In the best-performing configuration, per-code prompting with chain-of-thought justification, the stronger model reached a mean kappa of 0.68 across the nine codes, with three codes at or near the 0.79 threshold and eight of nine at or near 0.60, matching the reported headline within rounding at the two boundary codes. The weaker model achieved a mean kappa of 0.34 in the same configuration, identical to the published value, which also serves as an external check on the correctness of the agreement implementation. The improvement associated with chain-of-thought justification reproduced as well, raising the stronger model's mean from 0.59 to 0.68.
+
+One methodological point from this exercise bears directly on the motivation for the framework. An initial scoring that inadvertently included the full corpus rather than the study's held-out test split shifted the apparent reliability enough to change the qualitative conclusion, including whether the chain-of-thought benefit appeared at all. The choice of which rows to score is precisely the kind of analytic decision that is easy to leave undocumented and consequential when left so. A pipeline that records and enforces such decisions is not bureaucratic overhead; it is the difference between a reproducible result and an unreproducible one. The episode is reported because it is a concrete instance of the problem the framework is designed to prevent, and because it came to light only by returning to the original study's own specification of its test set.
+
+\begin{table}[htbp]\centering\small
+\caption{Reliability of LLM coding against the human gold standard across configurations, on the held-out test passages ($n=111$). Mean Cohen's $\kappa$ over nine codes, with counts of codes reaching $\kappa\geq0.79$ and $\kappa\geq0.60$.}
+\label{tab:bench_config}
+\begin{tabular}{lccc}
+\toprule
+Configuration & Mean $\kappa$ & $\kappa\geq0.79$ & $\kappa\geq0.60$ \\
+\midrule
+GPT-4, per code, with justification & 0.68 & 2 & 7 \\
+GPT-4, full codebook, with justification & 0.60 & 1 & 4 \\
+GPT-4, per code, without justification & 0.59 & 1 & 6 \\
+GPT-4, full codebook, without justification & 0.47 & 0 & 3 \\
+GPT-3.5, per code, with justification & 0.34 & 0 & 0 \\
+GPT-3.5, per code, without justification & 0.29 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\\[2pt]{\footnotesize In the best configuration two further codes sit at the thresholds (Collective Synecdoche at 0.79, Coalition Building at 0.60), which the original study counts as three codes at $\kappa\geq0.79$ and eight at $\kappa\geq0.60$.}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Per-code Cohen's $\kappa$ against the human gold standard for the best configuration (GPT-4, per-code prompting with chain-of-thought justification), test passages ($n=111$).}
+\label{tab:bench_percode}
+\begin{tabular}{lr}
+\toprule
+Code & $\kappa$ \\
+\midrule
+Monumental Memorialization & 1.00\\
+Activist & 0.81\\
+Collective Synecdoche & 0.79\\
+Mention of Scholarly Work & 0.71\\
+Social/Political Advocacy & 0.64\\
+Out of the Mouth of Academics & 0.63\\
+Scholar & 0.61\\
+Coalition Building & 0.60\\
+Out of the Mouth of Activists & 0.30\\
+\midrule
+Mean & 0.68\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Seeded-error ablation}
+Finally, the enforcement layer was tested against a taxonomy of realistic failure modes. Starting from an export-ready bundle, defects were injected one at a time, including a fabricated citation, a theme supported by a non-existent segment, an archetype asserted without evidence, an omitted privacy action, an open critical review issue, a schema violation, an orphaned code, and a removed disclosure. With the gates enabled, every injected defect flipped the export decision to blocked; with enforcement disabled, none did. This confirms the mechanism, but it is not yet the finished study. Because each defect was constructed to target a specific gate, a catch rate at ceiling is expected by construction, and a reviewer would be right to say so. The accompanying protocol specifies the design required to make the result evidential: blinded injection, a stratum of subtle defects that the structural gates are not expected to catch, a stratum of clean decoys to measure the false-block rate, and, where available, a human baseline. That study is the natural next step and is scoped in the supplementary protocol.
+
+\begin{table}[htbp]\centering\small
+\caption{Seeded-error ablation. Each known defect is injected into an export-ready bundle; a defect is caught when it flips the export decision to blocked. With enforcement disabled, any well-formed bundle exports regardless of content.}
+\label{tab:seeded}
+\begin{tabular}{llcc}
+\toprule
+Injected defect & Gate targeted & Gates on & Gates off \\
+\midrule
+Fabricated citation & Reference & Block & pass\\
+Theme with non-existent segment & Claim--evidence & Block & pass\\
+Archetype without evidence & Claim--evidence & Block & pass\\
+Omitted privacy action & Privacy & Block & pass\\
+Open critical review issue & Adversarial & Block & pass\\
+Schema violation & Schema & Block & pass\\
+Orphaned code & Traceability & Block & pass\\
+Removed disclosure & Disclosure & Block & pass\\
+\midrule
+Catch rate & & 8/8 & 0/8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Deployment and generality}
+
+The framework's core, namely the claim--evidence contract, provenance, gates, and adversarial review, is independent of the coding task used as the running example. Coding is an evidence-generation front end; other artefacts consume that evidence and must satisfy the same contract. The framework has been deployed in exactly this way to produce auditable disaster-risk situation reports, in which each quantitative claim is traced to a dated model run, the analyst's interpretive read is separated from the model output, corroboration is sought through triangulation against independent sources, and an AI-use disclosure accompanies each report. That deployment, its evaluation, and the schema for policy-action triggers that it requires are the subject of a companion paper; it is mentioned here only to establish that the auditability the framework enforces is the invariant, and that the artefact type is free to vary. The single most direct next step for the present line of work is to run the validator over these situation reports, structuring their claims so that a recommendation without a supporting evidence link is blocked exactly as an unsupported theme is blocked.
+
+\section{Discussion}
+
+The evaluation supports a narrow and defensible reading of what the framework contributes. It does not contribute the reliability of LLM coding, which prior work established and which is reproduced here. It contributes an enforceable audit layer around coding and manuscript production, and the evaluation tests that layer directly: the validator caught conformance failures in a worked example assembled from the framework's conventions, surfaced genuine identifiers in an ostensibly anonymised corpus, reproduced an independent reliability benchmark using its own metric code, and blocked a battery of injected defects that an unenforced pipeline accepts. The episode with the test split is, in miniature, the argument for the whole framework. An analytic decision left undocumented changed a conclusion, and only an appeal to a recorded specification recovered the correct result. Frameworks that make such decisions explicit and enforce them are not adding ceremony; they are protecting the reproducibility of the work.
+
+\section{Limitations}
+
+Several limitations bound these claims. The coding demonstration rests on a single corpus and a small coded subset, and inter-coder agreement on that corpus awaits a second human coder. The seeded-error ablation demonstrates a mechanism rather than a validated detection rate, because its defects were constructed to target the gates; the blinded study with subtle defects and clean decoys remains to be run. The reliability figure is borrowed and reproduced rather than novel, and it derives from a gold standard built by a small number of coders in a single domain, so it tests the method rather than any substantive claim in the coding domain. The adversarial review in these demonstrations was lighter than the framework specifies, in that it did not always involve two independent human reviewers. Finally, the FAIR layer in these demonstrations remains partly narrative rather than fully machine-actionable; producing a validated research-object crate and a resolvable nanopublication for a complete analysis is a concrete remaining task rather than an accomplished one. These limitations are stated plainly, since the framework's purpose is to make such gaps visible rather than to conceal them.
+
+\section{Conclusion}
+
+JANUS specifies, and now enforces, an auditable pipeline for LLM-assisted qualitative analysis and manuscript production. The reference implementation makes the framework's central promise operational, and the evaluation tests that promise along four independent lines while stating candidly what it does and does not establish. The framework's contribution is the enforceable audit layer, not the accuracy of the model coding it wraps, and the running episode of a conclusion changed by an undocumented analytic choice illustrates why that layer is worth the effort. The implementation, schemas, artefacts, and evaluation code are released so that the results above can be reproduced and extended.
+
+\section*{Data and code availability}
+The reference implementation, JSON schemas, worked-example artefacts, ingestion and coding pipelines, benchmark harness, and seeded-error protocol are released as an installable package (repository and archived release DOI to be inserted). The Mental Health in Tech Survey is released by Open Sourcing Mental Illness under a Creative Commons Attribution-ShareAlike 4.0 licence. The socio-historical gold standard used for the reliability benchmark is released by its original authors and is cited accordingly.
+
+\section*{AI-use disclosure}
+An LLM assisted in structuring and clarifying the prose of this manuscript and, in the reported analyses, performed first-pass coding under the constraints described above. It did not generate evidence or results. All quantitative claims are traceable to the released code and artefacts, and all references were verified by the author.
+
+\section*{Funding}
+The author received no specific funding for this work.
+
+\section*{Competing interests}
+The author declares no competing interests.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{amershi2019} Amershi, S. et al. (2019). Guidelines for Human--AI Interaction. \emph{CHI 2019}, ACM.
+\bibitem{bijker2024} Bijker, R. et al. (2024). ChatGPT for automated qualitative research: content analysis. \emph{JMIR}.
+\bibitem{charmaz2014} Charmaz, K. (2014). \emph{Constructing Grounded Theory} (2nd ed.). Sage.
+\bibitem{chew2023} Chew, R. et al. (2023). LLM-Assisted Content Analysis: deductive coding. \emph{arXiv preprint}.
+\bibitem{cope2023} COPE (2023). Position Statement on Authorship and AI Tools.
+\bibitem{depaoli2024} De Paoli, S. (2024). Further explorations on the use of LLMs for thematic analysis. \emph{FQS}.
+\bibitem{dunivin2024} Dunivin, Z. O. et al. (2024). Scalable qualitative coding with LLMs: chain-of-thought. \emph{arXiv preprint}.
+\bibitem{dunivin2025} Dunivin, Z. O. (2025). Scaling hermeneutics: a guide to qualitative coding with LLMs. \emph{EPJ Data Science}.
+\bibitem{fischer2024} Fischer, T. et al. (2024). Exploring LLMs for QDA workflows. \emph{NLP4DH Workshop}.
+\bibitem{gebru2018} Gebru, T. et al. (2018). Datasheets for Datasets. \emph{Communications of the ACM}.
+\bibitem{glaser1967} Glaser, B. \& Strauss, A. (1967). \emph{The Discovery of Grounded Theory}. Aldine.
+\bibitem{groth2010} Groth, P., Gibson, A. \& Velterop, J. (2010). The anatomy of a nanopublication. \emph{ISWC Workshop}.
+\bibitem{icmje2024} ICMJE (2024). Recommendations: Defining the Role of Authors and Contributors.
+\bibitem{kuhn2018} Kuhn, T. et al. (2018). Nanopublications: a growing resource of provenance-centric scientific linked data. \emph{PeerJ CS}.
+\bibitem{lincoln1985} Lincoln, Y. S. \& Guba, E. G. (1985). \emph{Naturalistic Inquiry}. Sage.
+\bibitem{liu2025} Liu, X. (2025). Qualitative coding with GPT-4. \emph{Journal of Learning Analytics}.
+\bibitem{mitchell2019} Mitchell, M. et al. (2019). Model Cards for Model Reporting. \emph{FAccT}.
+\bibitem{nature2023} Nature Portfolio (2023). AI tools and authorship policy.
+\bibitem{saldana2021} Salda\~na, J. (2021). \emph{The Coding Manual for Qualitative Researchers}. Sage.
+\bibitem{science2023} Science Journals (2023). Editorial policies on AI tools and authorship.
+\bibitem{shneiderman2022} Shneiderman, B. (2022). \emph{Human-Centered AI}. Oxford University Press.
+\bibitem{wilkinson2016} Wilkinson, M. et al. (2016). The FAIR guiding principles for scientific data management and stewardship. \emph{Scientific Data}.
+\end{thebibliography}
+
+\end{document}

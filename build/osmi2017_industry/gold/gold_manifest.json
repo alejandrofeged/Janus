@@ -1,0 +1,7 @@
+{
+  "source_corpus": "build/osmi2017_industry/corpus.json",
+  "n_requested": 50,
+  "n_selected": 50,
+  "seed": 17,
+  "stratification": "text-length tertiles"
+}

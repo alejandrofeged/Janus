@@ -1,0 +1,26 @@
+{
+  "test_split": "passage ids 9-119 (n=111), matching Dunivin notebook",
+  "gpt4_per_code_with_justification": {
+    "n": 111,
+    "mean_kappa": 0.676,
+    "codes_ge_0.79": 2,
+    "codes_ge_0.60": 7,
+    "per_code": {
+      "Scholar": 0.609,
+      "Activist": 0.811,
+      "Monumental Memorialization": 1.0,
+      "Mention of Scholarly Work": 0.712,
+      "Social/Political Advocacy": 0.636,
+      "Coalition Building": 0.597,
+      "Out of the Mouth of Academics": 0.627,
+      "Out of the Mouth of Activists": 0.304,
+      "Collective Synecdoche": 0.788
+    }
+  },
+  "published_headline": {
+    "ge_0.79": 3,
+    "ge_0.60": 8,
+    "gpt35_mean": 0.34
+  },
+  "note": "Reproduces headline within rounding: Collective Synecdoche 0.788 approx 0.79; Coalition Building 0.597 approx 0.60. GPT-3.5 mean 0.338 approx 0.34. Chain-of-thought (with justification) improves GPT-4 mean over without (see sweep)."
+}

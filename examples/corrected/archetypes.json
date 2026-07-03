@@ -1,0 +1,21 @@
+[
+  {
+    "archetype_id": "A001",
+    "label": "The Cautious Confidant",
+    "defining_features": [
+      "Fear of career repercussions",
+      "Reliance on peers instead of management",
+      "Perception of mental health as taboo in workplace"
+    ],
+    "supporting_evidence": [
+      "S001",
+      "S002",
+      "S003",
+      "S005"
+    ],
+    "metaphor_candidates": [
+      "Whispering in the Corridors"
+    ],
+    "limits": "Based on small sample; may not generalize across all respondents."
+  }
+]

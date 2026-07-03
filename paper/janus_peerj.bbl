@@ -1,0 +1,116 @@
+\begin{thebibliography}{}
+
+\bibitem[Amershi et~al., 2019]{amershi2019}
+Amershi, S., Weld, D., Vorvoreanu, M., et~al. (2019).
+\newblock Guidelines for human-{AI} interaction.
+\newblock In {\em Proceedings of the 2019 CHI Conference on Human Factors in
+  Computing Systems}. ACM.
+
+\bibitem[Bijker et~al., 2024]{bijker2024}
+Bijker, R. et~al. (2024).
+\newblock {ChatGPT} for automated qualitative research: Content analysis.
+\newblock {\em Journal of Medical Internet Research}.
+
+\bibitem[Charmaz, 2014]{charmaz2014}
+Charmaz, K. (2014).
+\newblock {\em Constructing Grounded Theory}.
+\newblock Sage, 2nd edition.
+
+\bibitem[Chew et~al., 2023]{chew2023}
+Chew, R. et~al. (2023).
+\newblock {LLM}-assisted content analysis: Deductive coding.
+\newblock arXiv preprint.
+
+\bibitem[{Committee on Publication Ethics}, 2023]{cope2023}
+{Committee on Publication Ethics} (2023).
+\newblock Position statement on authorship and {AI} tools.
+
+\bibitem[De~Paoli, 2024]{depaoli2024}
+De~Paoli, S. (2024).
+\newblock Further explorations on the use of large language models for thematic
+  analysis.
+\newblock {\em Forum: Qualitative Social Research}.
+
+\bibitem[Dunivin, 2024]{dunivin2024}
+Dunivin, Z.~O. (2024).
+\newblock Scalable qualitative coding with {LLMs}: Chain-of-thought reasoning
+  matches human performance in some hermeneutic tasks.
+\newblock {\em arXiv preprint arXiv:2401.15170}.
+
+\bibitem[Dunivin, 2025]{dunivin2025}
+Dunivin, Z.~O. (2025).
+\newblock Scaling hermeneutics: A guide to qualitative coding with {LLMs} for
+  reflexive content analysis.
+\newblock {\em EPJ Data Science}, 14(1):28.
+
+\bibitem[Fischer et~al., 2024]{fischer2024}
+Fischer, T. et~al. (2024).
+\newblock Exploring {LLMs} for qualitative data analysis workflows.
+\newblock In {\em NLP4DH Workshop}.
+
+\bibitem[Gebru et~al., 2018]{gebru2018}
+Gebru, T. et~al. (2018).
+\newblock Datasheets for datasets.
+\newblock {\em Communications of the ACM}.
+
+\bibitem[Glaser and Strauss, 1967]{glaser1967}
+Glaser, B. and Strauss, A. (1967).
+\newblock {\em The Discovery of Grounded Theory}.
+\newblock Aldine.
+
+\bibitem[Groth et~al., 2010]{groth2010}
+Groth, P., Gibson, A., and Velterop, J. (2010).
+\newblock The anatomy of a nanopublication.
+\newblock In {\em ISWC Workshop}.
+
+\bibitem[{International Committee of Medical Journal Editors}, 2024]{icmje2024}
+{International Committee of Medical Journal Editors} (2024).
+\newblock Recommendations: Defining the role of authors and contributors.
+
+\bibitem[Kuhn et~al., 2018]{kuhn2018}
+Kuhn, T. et~al. (2018).
+\newblock Nanopublications: A growing resource of provenance-centric scientific
+  linked data.
+\newblock {\em PeerJ Computer Science}.
+
+\bibitem[Lincoln and Guba, 1985]{lincoln1985}
+Lincoln, Y.~S. and Guba, E.~G. (1985).
+\newblock {\em Naturalistic Inquiry}.
+\newblock Sage.
+
+\bibitem[Liu, 2025]{liu2025}
+Liu, X. (2025).
+\newblock Qualitative coding with {GPT-4}.
+\newblock {\em Journal of Learning Analytics}.
+
+\bibitem[Mitchell et~al., 2019]{mitchell2019}
+Mitchell, M. et~al. (2019).
+\newblock Model cards for model reporting.
+\newblock In {\em Proceedings of the Conference on Fairness, Accountability,
+  and Transparency (FAccT)}.
+
+\bibitem[{Nature Portfolio}, 2023]{nature2023}
+{Nature Portfolio} (2023).
+\newblock {AI} tools and authorship policy.
+
+\bibitem[Salda{\~n}a, 2021]{saldana2021}
+Salda{\~n}a, J. (2021).
+\newblock {\em The Coding Manual for Qualitative Researchers}.
+\newblock Sage.
+
+\bibitem[{Science Journals}, 2023]{science2023}
+{Science Journals} (2023).
+\newblock Editorial policies on {AI} tools and authorship.
+
+\bibitem[Shneiderman, 2022]{shneiderman2022}
+Shneiderman, B. (2022).
+\newblock {\em Human-Centered {AI}}.
+\newblock Oxford University Press.
+
+\bibitem[Wilkinson et~al., 2016]{wilkinson2016}
+Wilkinson, M. et~al. (2016).
+\newblock The {FAIR} guiding principles for scientific data management and
+  stewardship.
+\newblock {\em Scientific Data}, 3:160018.
+
+\end{thebibliography}

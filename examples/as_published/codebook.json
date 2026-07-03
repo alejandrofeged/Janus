@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "created": "2025-09-04 11:35:00",
+  "philosophy": "inductive",
+  "codes": [
+    {"code_id": "C001", "label": "promotion_concern", "definition": "Fear of career consequences when disclosing mental health struggles.", "examples": ["I worry that admitting I struggle will ruin my promotion chances."]},
+    {"code_id": "C002", "label": "peer_preference", "definition": "Preference for discussing mental health with peers rather than management.", "examples": ["I'd rather talk to my peers—managers tend to dismiss mental health concerns."]},
+    {"code_id": "C003", "label": "stigma", "definition": "Perception of stigma or shame associated with mental illness.", "examples": ["There's stigma around mental illness, so I keep quiet."]},
+    {"code_id": "C004", "label": "lack_of_resources", "definition": "Employer does not mention or provide mental health support even when prompted.", "examples": ["They never mention mental health resources even when asked."]},
+    {"code_id": "C005", "label": "management_taboo", "definition": "Management treats mental health as inappropriate or taboo to discuss.", "examples": ["My boss treats mental health like a taboo, not something for casual talk."]}
+  ]
+}

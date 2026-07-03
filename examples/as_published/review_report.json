@@ -1,0 +1,1 @@
+{"review_id": "RREV001", "reviewer_role": "human_red_team", "checklist": ["Hallucination", "Bias", "Loss of voice", "Overgeneralization", "Privacy"], "issues": ["Potential overgeneralization of 'resource_gap' term"], "severity": "medium", "actions": ["Refined to 'lack_of_resources' for clarity"], "status": "resolved"}

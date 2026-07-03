@@ -1,0 +1,63 @@
+[
+  {
+    "segment_id": "S001",
+    "doc_id": "R001",
+    "start": 0,
+    "end": 65,
+    "quote": "I worry that admitting I struggle will ruin my promotion chances.",
+    "codes": [
+      "C001"
+    ],
+    "coder": "hybrid",
+    "confidence": 0.95
+  },
+  {
+    "segment_id": "S002",
+    "doc_id": "R002",
+    "start": 0,
+    "end": 76,
+    "quote": "I'd rather talk to my peers—managers tend to dismiss mental health concerns.",
+    "codes": [
+      "C002",
+      "C005"
+    ],
+    "coder": "hybrid",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "S003",
+    "doc_id": "R003",
+    "start": 0,
+    "end": 54,
+    "quote": "There's stigma around mental illness, so I keep quiet.",
+    "codes": [
+      "C003"
+    ],
+    "coder": "hybrid",
+    "confidence": 0.95
+  },
+  {
+    "segment_id": "S004",
+    "doc_id": "R004",
+    "start": 0,
+    "end": 59,
+    "quote": "They never mention mental health resources even when asked.",
+    "codes": [
+      "C004"
+    ],
+    "coder": "hybrid",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "S005",
+    "doc_id": "R005",
+    "start": 0,
+    "end": 73,
+    "quote": "My boss treats mental health like a taboo, not something for casual talk.",
+    "codes": [
+      "C005"
+    ],
+    "coder": "hybrid",
+    "confidence": 0.9
+  }
+]

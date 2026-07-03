@@ -1,0 +1,14 @@
+{
+  "report_id": "REF001",
+  "style": "APA",
+  "items": [
+    {
+      "in_text_citation": "Lincoln & Guba, 1985",
+      "claimed_source": "Naturalistic Inquiry. Sage.",
+      "found": true,
+      "match_quality": 1.0,
+      "action": "accept"
+    }
+  ],
+  "status": "complete"
+}

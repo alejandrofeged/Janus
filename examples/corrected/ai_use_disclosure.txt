@@ -1,0 +1,1 @@
+We used an LLM for: (a) first-pass inductive coding; (b) clustering into themes and archetype/metaphor suggestion; (c) manuscript clarity and structure. Humans performed interpretation, validation, ethics, and all evidentiary claims. All prompts and outputs are logged; references were manually verified. Model: <model-name>; version: <ver>; prompt log IDs: <ids>.

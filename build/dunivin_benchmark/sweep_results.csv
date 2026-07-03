@@ -1,0 +1,7 @@
+config,mean_kappa,overall_kappa,kappa>=0.79,kappa>=0.60
+per-code-with-justification_t=0_top_p=1_model=gpt-4,0.676,0.711,2,7
+full-codebook_with_justification_t=0_top_p=1_model=gpt-4,0.596,0.645,1,4
+per-code-without-justification_t=0_top_p=1_model=gpt-4,0.592,0.64,1,6
+full-codebook_without_justification_t=0_top_p=1_model=gpt-4,0.465,0.551,0,3
+per-code-with-justification_t=0_top_p=1_model=gpt-3.5,0.338,0.381,0,0
+per-code-without-justification_t=0_top_p=1_model=gpt-3.5,0.291,0.319,0,0

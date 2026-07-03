@@ -1,0 +1,694 @@
+[
+  {
+    "segment_id": "G0001",
+    "doc_id": "2017_industry_improvement_0004",
+    "start": 0,
+    "end": 82,
+    "quote": "I think tech is more internal and they don't really talk about feelings or issues.",
+    "codes": [
+      "C012"
+    ],
+    "coder": "llm",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "G0002",
+    "doc_id": "2017_industry_improvement_0010",
+    "start": 0,
+    "end": 105,
+    "quote": "Be open about talking about and open about accommodations for it and stop pushing workers toward burnout.",
+    "codes": [
+      "C002",
+      "C015",
+      "C008"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0003",
+    "doc_id": "2017_industry_improvement_0028",
+    "start": 0,
+    "end": 196,
+    "quote": "I think that the industry provides appropriate benefits and that attitudes are accepting of differences. However, the tech industry is notoriously stressful, and likely to exacerbate difficulties.",
+    "codes": [
+      "C016",
+      "C013"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0004",
+    "doc_id": "2017_industry_improvement_0029",
+    "start": 0,
+    "end": 263,
+    "quote": "Much increased spending / education on better understanding mental health, generally, how and in what ways these diseases affect the afflicted, coupled with an unwavering commitment to provide the support so long as the employee keeps his / her end of the bargain",
+    "codes": [
+      "C005",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0005",
+    "doc_id": "2017_industry_improvement_0055",
+    "start": 57,
+    "end": 198,
+    "quote": "Providing that information or notation of behavioral anomalies could allow the employee to make a better judgement call on getting treatment.",
+    "codes": [
+      "C018"
+    ],
+    "coder": "llm",
+    "confidence": 0.6
+  },
+  {
+    "segment_id": "G0006",
+    "doc_id": "2017_industry_improvement_0060",
+    "start": 0,
+    "end": 105,
+    "quote": "Raising awareness. Group wellness activities. Top down communication and people to talk to at all levels.",
+    "codes": [
+      "C005",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0007",
+    "doc_id": "2017_industry_improvement_0072",
+    "start": 0,
+    "end": 124,
+    "quote": "Listen, be compassionate, obey the law, and realize that working with an individual creates loyalty, not a shirking of duty.",
+    "codes": [
+      "C009"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0008",
+    "doc_id": "2017_industry_improvement_0078",
+    "start": 0,
+    "end": 112,
+    "quote": "Empathy, Empathy, Empathy. We are not coding robots. Know your people, create open and supportive working place.",
+    "codes": [
+      "C009",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0009",
+    "doc_id": "2017_industry_improvement_0081",
+    "start": 0,
+    "end": 113,
+    "quote": "Employ, or contract, coaching with someone that has a background in both professional coaching and mental health.",
+    "codes": [
+      "C007"
+    ],
+    "coder": "llm",
+    "confidence": 0.75
+  },
+  {
+    "segment_id": "G0010",
+    "doc_id": "2017_industry_improvement_0083",
+    "start": 0,
+    "end": 77,
+    "quote": "Be more open about the conversation; make it part of a culture of inclusivity",
+    "codes": [
+      "C002",
+      "C017"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0011",
+    "doc_id": "2017_industry_improvement_0102",
+    "start": 0,
+    "end": 174,
+    "quote": "Be more ok with flexible work hours and conditions. Let the work stand for itself instead of the hours put in at specific times. 9-5 5 days a week isn't possible for everyone",
+    "codes": [
+      "C006"
+    ],
+    "coder": "llm",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "G0012",
+    "doc_id": "2017_industry_improvement_0110",
+    "start": 0,
+    "end": 96,
+    "quote": "Give managers training on how to help support people with mental health issues in the workplace.",
+    "codes": [
+      "C004"
+    ],
+    "coder": "llm",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "G0013",
+    "doc_id": "2017_industry_improvement_0110",
+    "start": 97,
+    "end": 146,
+    "quote": "Facilities that are available for quiet time etc.",
+    "codes": [
+      "C015"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0014",
+    "doc_id": "2017_industry_improvement_0110",
+    "start": 278,
+    "end": 363,
+    "quote": "Managers share their own struggles with the people they work with to destigmatise it.",
+    "codes": [
+      "C003",
+      "C001"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0015",
+    "doc_id": "2017_industry_improvement_0116",
+    "start": 0,
+    "end": 58,
+    "quote": "Open to ideas, funded to support, too many aspergers jokes",
+    "codes": [
+      "C007",
+      "C001"
+    ],
+    "coder": "llm",
+    "confidence": 0.65
+  },
+  {
+    "segment_id": "G0016",
+    "doc_id": "2017_industry_improvement_0121",
+    "start": 0,
+    "end": 346,
+    "quote": "They could be flexible and understand that placing individuals under duress is not healthy. They could accept that some people do not cope well with stress and need extra support. \nThey could also ask what support people need, and engage the services of mental health practitioners to make suggestions for positive improvements to the work place.",
+    "codes": [
+      "C010",
+      "C013",
+      "C007"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0017",
+    "doc_id": "2017_industry_improvement_0136",
+    "start": 0,
+    "end": 116,
+    "quote": "Stop stigmatising mental health and taking it as a joke or something that you \"can overcome with a bit of chocolate\"",
+    "codes": [
+      "C001",
+      "C014"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0018",
+    "doc_id": "2017_industry_improvement_0145",
+    "start": 0,
+    "end": 193,
+    "quote": "Stop giving in and being controlled by fear, on both sides. Managers and above should have the responsibility to make it very obvious that mental health is strongly supported in the work place.",
+    "codes": [
+      "C011",
+      "C003"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0019",
+    "doc_id": "2017_industry_improvement_0198",
+    "start": 0,
+    "end": 250,
+    "quote": "I think most workplaces in tech just struggle with diversity in general. And placing more value in different types of people, i.e. race/gender/life experience/mental health/family balance, are all related to how the industry as a whole could improve.",
+    "codes": [
+      "C017"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0020",
+    "doc_id": "2017_industry_improvement_0200",
+    "start": 0,
+    "end": 143,
+    "quote": "More education, less stigma, more flexible work conditions would be nice. Less open floor plans because that is just one long PTSD trigger. x_x",
+    "codes": [
+      "C005",
+      "C001",
+      "C006"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0021",
+    "doc_id": "2017_industry_improvement_0204",
+    "start": 0,
+    "end": 179,
+    "quote": "In US tech start-ups should offer private healthcare (UK we have National Health Service). \nTake care not to stress people over measurements such as commits/day, story points etc.",
+    "codes": [
+      "C007",
+      "C013"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0022",
+    "doc_id": "2017_industry_improvement_0208",
+    "start": 0,
+    "end": 129,
+    "quote": "It's completely a taboo topic. I've read something on the internet, but never in the workplace. There should be more focus on it.",
+    "codes": [
+      "C012",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0023",
+    "doc_id": "2017_industry_improvement_0218",
+    "start": 0,
+    "end": 339,
+    "quote": "The stigma seems to be going away (eg in Twitter tech communities I see more well-known folks talking about mental health issues) but this still needs work. The next step imo would be more public awareness of effective treatment options: we start to recognise we (collectively) can have problems, next question is what do we do about them?",
+    "codes": [
+      "C001",
+      "C005"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0024",
+    "doc_id": "2017_industry_improvement_0230",
+    "start": 0,
+    "end": 148,
+    "quote": "Talk about mental health openly and continually. Remove stigma from discussing mental health. Give risk-free channels to request mental health help.",
+    "codes": [
+      "C002",
+      "C001",
+      "C011"
+    ],
+    "coder": "llm",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "G0025",
+    "doc_id": "2017_industry_improvement_0246",
+    "start": 0,
+    "end": 239,
+    "quote": "They should express awareness of mental health issues and that they know how people struggle with sharing and seeking help because of shame and stigma. They should value and model vulnerability and then follow through by providing support.",
+    "codes": [
+      "C001",
+      "C003",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0026",
+    "doc_id": "2017_industry_improvement_0298",
+    "start": 0,
+    "end": 118,
+    "quote": "I think overall wellness education to be forefront in the minds of employers and provided appropriately for employees.",
+    "codes": [
+      "C005"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0027",
+    "doc_id": "2017_industry_improvement_0304",
+    "start": 0,
+    "end": 209,
+    "quote": "Hold trainings to normalize mental health issues.  To help reduce the stigma and reinforce how prevalent they actually are and how with treatment people with mental health issues are the same as everyone else.",
+    "codes": [
+      "C005",
+      "C001"
+    ],
+    "coder": "llm",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "G0028",
+    "doc_id": "2017_industry_improvement_0315",
+    "start": 0,
+    "end": 256,
+    "quote": "Society as a whole doesn't understand or support mental illness. I just saw my primary care doctor at Kaiser, and he told me to \"get back to work soon\" while I am fighting for a reason to keep on going with this severe depressive episode (I have bipolar 2)",
+    "codes": [
+      "C014"
+    ],
+    "coder": "llm",
+    "confidence": 0.7
+  },
+  {
+    "segment_id": "G0029",
+    "doc_id": "2017_industry_improvement_0332",
+    "start": 0,
+    "end": 101,
+    "quote": "maybe stop with the \"indestructible tech guys\" myth, show the employees that it's ok to be vulnerable",
+    "codes": [
+      "C001",
+      "C012"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0030",
+    "doc_id": "2017_industry_improvement_0333",
+    "start": 0,
+    "end": 189,
+    "quote": "The most people I see in the industry don't like to talk about it. That makes it difficult to improve the support. As long as there is a safe place with people you know good it is possible.",
+    "codes": [
+      "C012",
+      "C011"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0031",
+    "doc_id": "2017_industry_improvement_0352",
+    "start": 0,
+    "end": 73,
+    "quote": "First of all learning about it, and then talking more with his employees.",
+    "codes": [
+      "C005",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0032",
+    "doc_id": "2017_industry_improvement_0373",
+    "start": 0,
+    "end": 53,
+    "quote": "We have a reasonable health system in the Netherlands",
+    "codes": [
+      "C016"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0033",
+    "doc_id": "2017_industry_improvement_0384",
+    "start": 0,
+    "end": 161,
+    "quote": "Companies should cover mental health issues and disorders on health coverage and create campaigns to encourage people to get treatment or openly talk about those",
+    "codes": [
+      "C007",
+      "C005",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0034",
+    "doc_id": "2017_industry_improvement_0386",
+    "start": 0,
+    "end": 75,
+    "quote": "Assurance from companies that anonymity and full support will be guaranteed",
+    "codes": [
+      "C011",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0035",
+    "doc_id": "2017_industry_improvement_0420",
+    "start": 0,
+    "end": 70,
+    "quote": "Make it easier for managers to provide adjustments for those suffering",
+    "codes": [
+      "C015"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0036",
+    "doc_id": "2017_industry_improvement_0504",
+    "start": 0,
+    "end": 88,
+    "quote": "I think there are lots of people in tech who could use assistance, but who don't get it.",
+    "codes": [
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.7
+  },
+  {
+    "segment_id": "G0037",
+    "doc_id": "2017_industry_improvement_0528",
+    "start": 0,
+    "end": 88,
+    "quote": "Stop advocating late-hour work and meeting impossible deadlines as the cool thing to do.",
+    "codes": [
+      "C008"
+    ],
+    "coder": "llm",
+    "confidence": 0.9
+  },
+  {
+    "segment_id": "G0038",
+    "doc_id": "2017_industry_improvement_0528",
+    "start": 89,
+    "end": 195,
+    "quote": "Openly admit to feelings of anxiety or frustration or depression, especially from people in leading roles.",
+    "codes": [
+      "C003",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0039",
+    "doc_id": "2017_industry_improvement_0528",
+    "start": 268,
+    "end": 329,
+    "quote": "Allow (and applaud) taking a break if things are not working.",
+    "codes": [
+      "C006"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0040",
+    "doc_id": "2017_industry_improvement_0550",
+    "start": 0,
+    "end": 83,
+    "quote": "More time off with less explanations.  EAPs.  Flexible schedules and work location.",
+    "codes": [
+      "C006",
+      "C007"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0041",
+    "doc_id": "2017_industry_improvement_0572",
+    "start": 0,
+    "end": 42,
+    "quote": "Raise awareness, be open, support affected",
+    "codes": [
+      "C005",
+      "C002",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0042",
+    "doc_id": "2017_industry_improvement_0582",
+    "start": 0,
+    "end": 88,
+    "quote": "Oh gosh, that's a huge question. Mainly be kind and patient and provide support options.",
+    "codes": [
+      "C009",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0043",
+    "doc_id": "2017_industry_improvement_0619",
+    "start": 0,
+    "end": 148,
+    "quote": "Be a lot more explicit on their processes and procedures. Be pro-active voices in the industry for good mental health support and help remove stigma",
+    "codes": [
+      "C019",
+      "C001"
+    ],
+    "coder": "llm",
+    "confidence": 0.75
+  },
+  {
+    "segment_id": "G0044",
+    "doc_id": "2017_industry_improvement_0624",
+    "start": 0,
+    "end": 112,
+    "quote": "Having more people high in the management chain talk openly about their mental health issues without retaliation",
+    "codes": [
+      "C003",
+      "C011"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0045",
+    "doc_id": "2017_industry_improvement_0637",
+    "start": 0,
+    "end": 97,
+    "quote": "Better awareness culture-wise. Admins letting employees know about options for treatment/time off",
+    "codes": [
+      "C005",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0046",
+    "doc_id": "2017_industry_improvement_0643",
+    "start": 0,
+    "end": 85,
+    "quote": "Raise more awareness, create an environment where openness and respect is celebrated.",
+    "codes": [
+      "C005",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0047",
+    "doc_id": "2017_industry_improvement_0649",
+    "start": 0,
+    "end": 73,
+    "quote": "Boss should talk openly about the benefits of mental and physical health.",
+    "codes": [
+      "C003",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.85
+  },
+  {
+    "segment_id": "G0048",
+    "doc_id": "2017_industry_improvement_0671",
+    "start": 0,
+    "end": 108,
+    "quote": "Implement practices that would avoid the stigma of mental health disorders. We are all alittle crazy, right?",
+    "codes": [
+      "C001"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0049",
+    "doc_id": "2017_industry_improvement_0690",
+    "start": 0,
+    "end": 124,
+    "quote": "In general I think most of the tech industry places work ahead of personal health and contributes to mental health disorders",
+    "codes": [
+      "C008",
+      "C013"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0050",
+    "doc_id": "2017_industry_improvement_0701",
+    "start": 0,
+    "end": 50,
+    "quote": "They want to be well intent to keep their employes",
+    "codes": [
+      "C016"
+    ],
+    "coder": "llm",
+    "confidence": 0.7
+  },
+  {
+    "segment_id": "G0051",
+    "doc_id": "2017_industry_improvement_0713",
+    "start": 0,
+    "end": 70,
+    "quote": "Industry thinks that the brain is something that a person can control.",
+    "codes": [
+      "C014"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0052",
+    "doc_id": "2017_industry_improvement_0716",
+    "start": 0,
+    "end": 545,
+    "quote": "On an individual/peer level, I think there's some awareness that a lot of us have \"social\" issues that are sometimes related to mental health disorders/issues. It seems like that would give people in our industry at least a step up in handling the conversation. My experience seems to reflect that. On a more institutional level, I'm not sure of a best course that would fit all. In my personal experience, efforts toward supportive conversation and connection to relevant resources were lacking from management, so that's a good place to start.",
+    "codes": [
+      "C005",
+      "C010",
+      "C002"
+    ],
+    "coder": "llm",
+    "confidence": 0.75
+  },
+  {
+    "segment_id": "G0053",
+    "doc_id": "2017_industry_improvement_0730",
+    "start": 0,
+    "end": 189,
+    "quote": "Mental health is not widely acknowledged as an issue worthy of accommodation without documentation. One cannot have a mental health day as easily as one may have a sick day for a cold, etc.",
+    "codes": [
+      "C015",
+      "C014"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  },
+  {
+    "segment_id": "G0054",
+    "doc_id": "2017_industry_improvement_0745",
+    "start": 0,
+    "end": 180,
+    "quote": "As I see it being talked about at conferences, I think the more we can educate others about mental health issues and how to be supportive, the better and more supportive we can be.",
+    "codes": [
+      "C005",
+      "C010"
+    ],
+    "coder": "llm",
+    "confidence": 0.8
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "run_id": "PII001",
+  "docs_scanned": 5,
+  "pii_hits": [],
+  "actions": [
+    "Dataset pre-anonymized by OSMI; verified no direct identifiers in selected free-text fields"
+  ]
+}

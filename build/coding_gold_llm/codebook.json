@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "philosophy": "inductive",
+  "provenance": "LLM first-pass coding (Claude, in-chat) over 50-doc stratified gold subset; definitions author-reviewed",
+  "codes": [
+    {
+      "code_id": "C001",
+      "label": "reduce_stigma",
+      "definition": "Reducing, removing, or stopping stigma, shame, or taboo around mental illness."
+    },
+    {
+      "code_id": "C002",
+      "label": "open_dialogue",
+      "definition": "Encouraging open, continual, normalized conversation about mental health at work."
+    },
+    {
+      "code_id": "C003",
+      "label": "leadership_modeling",
+      "definition": "Managers or senior leaders speaking openly about their own mental health to normalize it."
+    },
+    {
+      "code_id": "C004",
+      "label": "manager_training",
+      "definition": "Training or equipping managers to recognize and support mental health."
+    },
+    {
+      "code_id": "C005",
+      "label": "education_awareness",
+      "definition": "Raising awareness or educating employees about mental health, treatment, or prevalence."
+    },
+    {
+      "code_id": "C006",
+      "label": "flexible_work",
+      "definition": "Flexible hours, location, breaks, time off, or mental health days."
+    },
+    {
+      "code_id": "C007",
+      "label": "benefits_coverage",
+      "definition": "Health coverage, insurance, EAPs, or funded access to treatment or coaching."
+    },
+    {
+      "code_id": "C008",
+      "label": "burnout_overwork",
+      "definition": "Criticising overwork, long hours, impossible deadlines, or burnout-glorifying culture."
+    },
+    {
+      "code_id": "C009",
+      "label": "empathy_compassion",
+      "definition": "Calls for empathy, kindness, compassion, patience, or treating workers as people."
+    },
+    {
+      "code_id": "C010",
+      "label": "provide_support",
+      "definition": "Providing or following through on concrete support, assistance, or resources."
+    },
+    {
+      "code_id": "C011",
+      "label": "confidentiality_safety",
+      "definition": "Safe, anonymous, risk-free channels; support without fear of retaliation."
+    },
+    {
+      "code_id": "C012",
+      "label": "taboo_silence",
+      "definition": "Observing that tech culture avoids or silences mental health discussion."
+    },
+    {
+      "code_id": "C013",
+      "label": "stress_culture",
+      "definition": "Tech work as inherently stressful or as exacerbating mental health difficulties."
+    },
+    {
+      "code_id": "C014",
+      "label": "misunderstanding_mh",
+      "definition": "Misconceptions that mental illness is controllable or trivial, or that it is not understood."
+    },
+    {
+      "code_id": "C015",
+      "label": "accommodation",
+      "definition": "Providing workplace accommodations or adjustments, including without documentation."
+    },
+    {
+      "code_id": "C016",
+      "label": "positive_appraisal",
+      "definition": "View that the industry already handles mental health adequately or is well-intentioned."
+    },
+    {
+      "code_id": "C017",
+      "label": "diversity_inclusion",
+      "definition": "Framing mental health within broader diversity and inclusion of different people."
+    },
+    {
+      "code_id": "C018",
+      "label": "early_intervention",
+      "definition": "Employers noticing behavioural changes to prompt or aid timely treatment."
+    },
+    {
+      "code_id": "C019",
+      "label": "policy_transparency",
+      "definition": "Clear, explicit processes or procedures for mental health support."
+    }
+  ]
+}

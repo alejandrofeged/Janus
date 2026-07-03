@@ -1,0 +1,30 @@
+{
+  "run_id": "PII_2017_employer_conversation",
+  "docs_scanned": 167,
+  "pii_hits": [
+    {
+      "doc_id": "2017_employer_conversation_0003",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_employer_conversation_0066",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_employer_conversation_0428",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_employer_conversation_0501",
+      "type": "possible_name",
+      "count": 1
+    }
+  ],
+  "actions": [
+    "No direct identifiers detected in selected field; no redaction required",
+    "4 documents flagged for manual name review (advisory)"
+  ]
+}

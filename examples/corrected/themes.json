@@ -1,0 +1,36 @@
+[
+  {
+    "theme_id": "T001",
+    "label": "Silence & Career Anxiety",
+    "member_codes": [
+      "C001",
+      "C003"
+    ],
+    "supporting_segments": [
+      "S001",
+      "S003"
+    ],
+    "method": "cluster_llm",
+    "parameters": {
+      "strategy": "inductive clustering"
+    }
+  },
+  {
+    "theme_id": "T002",
+    "label": "Peer Reliance & Institutional Silence",
+    "member_codes": [
+      "C002",
+      "C004",
+      "C005"
+    ],
+    "supporting_segments": [
+      "S002",
+      "S004",
+      "S005"
+    ],
+    "method": "cluster_llm",
+    "parameters": {
+      "strategy": "inductive clustering"
+    }
+  }
+]

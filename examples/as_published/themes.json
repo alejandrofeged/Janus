@@ -1,0 +1,4 @@
+[
+  {"theme_id": "T001", "label": "Silence & Career Anxiety", "member_codes": ["promotion_concern", "stigma"], "supporting_segments": ["S001", "S003"], "method": "cluster_llm", "parameters": {"strategy": "inductive clustering"}},
+  {"theme_id": "T002", "label": "Peer Reliance & Institutional Silence", "member_codes": ["peer_preference", "lack_of_resources", "management_taboo"], "supporting_segments": ["S002", "S004", "S005"], "method": "cluster_llm", "parameters": {"strategy": "inductive clustering"}}
+]

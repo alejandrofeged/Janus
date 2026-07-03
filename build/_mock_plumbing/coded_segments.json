@@ -1,0 +1,6060 @@
+[
+  {
+    "segment_id": "SEG00001",
+    "doc_id": "2017_industry_improvement_0001",
+    "start": 25,
+    "end": 51,
+    "quote": "ut it to lessen the stigma",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00002",
+    "doc_id": "2017_industry_improvement_0001",
+    "start": 0,
+    "end": 46,
+    "quote": "raise awareness, talk about it to lessen the s",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00003",
+    "doc_id": "2017_industry_improvement_0001",
+    "start": 0,
+    "end": 51,
+    "quote": "raise awareness, talk about it to lessen the stigma",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00004",
+    "doc_id": "2017_industry_improvement_0002",
+    "start": 0,
+    "end": 40,
+    "quote": "Education and awareness, statistics, add",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00005",
+    "doc_id": "2017_industry_improvement_0002",
+    "start": 55,
+    "end": 83,
+    "quote": "ting to the company handbook",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00006",
+    "doc_id": "2017_industry_improvement_0003",
+    "start": 0,
+    "end": 44,
+    "quote": "More support, less burnout and death marches",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00007",
+    "doc_id": "2017_industry_improvement_0004",
+    "start": 0,
+    "end": 60,
+    "quote": "I think tech is more internal and they don't really talk abo",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00008",
+    "doc_id": "2017_industry_improvement_0005",
+    "start": 0,
+    "end": 40,
+    "quote": "Awareness, changed work schedules and ex",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00009",
+    "doc_id": "2017_industry_improvement_0006",
+    "start": 0,
+    "end": 60,
+    "quote": "Be more vocal about supporting employees with issues, and su",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00010",
+    "doc_id": "2017_industry_improvement_0007",
+    "start": 0,
+    "end": 60,
+    "quote": "I think we over work ourselves and each other. We expect eve",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00011",
+    "doc_id": "2017_industry_improvement_0010",
+    "start": 23,
+    "end": 83,
+    "quote": "bout and open about accommodations for it and stop pushing w",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00012",
+    "doc_id": "2017_industry_improvement_0011",
+    "start": 0,
+    "end": 59,
+    "quote": "Make employees more aware of any programs they have options",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00013",
+    "doc_id": "2017_industry_improvement_0013",
+    "start": 37,
+    "end": 96,
+    "quote": "mental health sick leave should be just as important as nor",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00014",
+    "doc_id": "2017_industry_improvement_0014",
+    "start": 0,
+    "end": 54,
+    "quote": "People do not talk about it enough. There are not enou",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00015",
+    "doc_id": "2017_industry_improvement_0015",
+    "start": 0,
+    "end": 45,
+    "quote": "More awareness both for ability to find treat",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00016",
+    "doc_id": "2017_industry_improvement_0018",
+    "start": 0,
+    "end": 40,
+    "quote": "Awareness & open talks to lower the obst",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00017",
+    "doc_id": "2017_industry_improvement_0019",
+    "start": 48,
+    "end": 108,
+    "quote": "t start I find. And educating people is of utmost importance",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00018",
+    "doc_id": "2017_industry_improvement_0019",
+    "start": 0,
+    "end": 54,
+    "quote": "Speaking more openly without judgement is a great star",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00019",
+    "doc_id": "2017_industry_improvement_0022",
+    "start": 39,
+    "end": 99,
+    "quote": "tal health and what resources are available internally and e",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00020",
+    "doc_id": "2017_industry_improvement_0023",
+    "start": 0,
+    "end": 60,
+    "quote": "Be more open about mental health issues and offer support to",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00021",
+    "doc_id": "2017_industry_improvement_0024",
+    "start": 0,
+    "end": 53,
+    "quote": "We have ZERO coverage for any mental health counselli",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00022",
+    "doc_id": "2017_industry_improvement_0027",
+    "start": 76,
+    "end": 126,
+    "quote": "about mental health resources would go a long way.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00023",
+    "doc_id": "2017_industry_improvement_0028",
+    "start": 27,
+    "end": 87,
+    "quote": "rovides appropriate benefits and that attitudes are acceptin",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00024",
+    "doc_id": "2017_industry_improvement_0029",
+    "start": 6,
+    "end": 66,
+    "quote": "ncreased spending / education on better understanding mental",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00025",
+    "doc_id": "2017_industry_improvement_0031",
+    "start": 0,
+    "end": 60,
+    "quote": "Be into it at all. Tech companies jump at the chance to part",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00026",
+    "doc_id": "2017_industry_improvement_0035",
+    "start": 0,
+    "end": 60,
+    "quote": "Knowing about mental health issue appears in everywhere in t",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00027",
+    "doc_id": "2017_industry_improvement_0036",
+    "start": 0,
+    "end": 60,
+    "quote": "Open dialogs about mental health, a cutback on hours, less o",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00028",
+    "doc_id": "2017_industry_improvement_0037",
+    "start": 0,
+    "end": 59,
+    "quote": "Recognizing that people have problems and give them time to",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00029",
+    "doc_id": "2017_industry_improvement_0040",
+    "start": 0,
+    "end": 43,
+    "quote": "More focus on personal time and well being.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00030",
+    "doc_id": "2017_industry_improvement_0042",
+    "start": 0,
+    "end": 60,
+    "quote": "Get some LCSW's in there to talk with folks. A lot of IT fol",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00031",
+    "doc_id": "2017_industry_improvement_0043",
+    "start": 0,
+    "end": 51,
+    "quote": "Remove the stigma of it being a condition of hiring",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00032",
+    "doc_id": "2017_industry_improvement_0045",
+    "start": 4,
+    "end": 64,
+    "quote": "rally be open about resources and the commonness of Mental H",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00033",
+    "doc_id": "2017_industry_improvement_0046",
+    "start": 0,
+    "end": 60,
+    "quote": "Clients (of agencies, etc.) are less forgiving of mental ill",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00034",
+    "doc_id": "2017_industry_improvement_0047",
+    "start": 0,
+    "end": 60,
+    "quote": "I think rules should be established and enforced around brea",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00035",
+    "doc_id": "2017_industry_improvement_0048",
+    "start": 35,
+    "end": 62,
+    "quote": "her, provide health benefit",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00036",
+    "doc_id": "2017_industry_improvement_0049",
+    "start": 108,
+    "end": 147,
+    "quote": "also openly provide resources for help.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00037",
+    "doc_id": "2017_industry_improvement_0049",
+    "start": 93,
+    "end": 147,
+    "quote": ".  They should also openly provide resources for help.",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00038",
+    "doc_id": "2017_industry_improvement_0050",
+    "start": 15,
+    "end": 75,
+    "quote": "s programs, talking openly about, which is something I see m",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00039",
+    "doc_id": "2017_industry_improvement_0052",
+    "start": 110,
+    "end": 170,
+    "quote": "irect contribution. Train managers and employees about signs",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00040",
+    "doc_id": "2017_industry_improvement_0052",
+    "start": 116,
+    "end": 176,
+    "quote": "contribution. Train managers and employees about signs of de",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00041",
+    "doc_id": "2017_industry_improvement_0054",
+    "start": 0,
+    "end": 60,
+    "quote": "Recognise and address the Global issues of CVS or Screen Fat",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00042",
+    "doc_id": "2017_industry_improvement_0055",
+    "start": 0,
+    "end": 60,
+    "quote": "They see the employees daily for weeks and years on end. Pro",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00043",
+    "doc_id": "2017_industry_improvement_0056",
+    "start": 0,
+    "end": 39,
+    "quote": "Training, and guidelines, may help deal",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00044",
+    "doc_id": "2017_industry_improvement_0059",
+    "start": 0,
+    "end": 60,
+    "quote": "Empathy. Every industry should pause and consider the experi",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00045",
+    "doc_id": "2017_industry_improvement_0060",
+    "start": 0,
+    "end": 48,
+    "quote": "Raising awareness. Group wellness activities. To",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00046",
+    "doc_id": "2017_industry_improvement_0062",
+    "start": 0,
+    "end": 60,
+    "quote": "Encourage people to be open. Encourage people with MH issues",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00047",
+    "doc_id": "2017_industry_improvement_0063",
+    "start": 0,
+    "end": 60,
+    "quote": "Its about perception, they cannot manage their perceptions a",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00048",
+    "doc_id": "2017_industry_improvement_0064",
+    "start": 0,
+    "end": 60,
+    "quote": "Acknowledge when there is a lack of balance in work/life and",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00049",
+    "doc_id": "2017_industry_improvement_0068",
+    "start": 0,
+    "end": 53,
+    "quote": "Offer better benefits, like an HSA/FSA match in recog",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00050",
+    "doc_id": "2017_industry_improvement_0070",
+    "start": 57,
+    "end": 86,
+    "quote": "are when discussing benefits.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00051",
+    "doc_id": "2017_industry_improvement_0072",
+    "start": 0,
+    "end": 60,
+    "quote": "Listen, be compassionate, obey the law, and realize that wor",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00052",
+    "doc_id": "2017_industry_improvement_0073",
+    "start": 0,
+    "end": 41,
+    "quote": "Destigmatize it so that people don't feel",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00053",
+    "doc_id": "2017_industry_improvement_0074",
+    "start": 0,
+    "end": 59,
+    "quote": "The industry as a whole is very stressful -- if people were",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00054",
+    "doc_id": "2017_industry_improvement_0075",
+    "start": 0,
+    "end": 45,
+    "quote": "Just talk about it. Treat it like any other h",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00055",
+    "doc_id": "2017_industry_improvement_0076",
+    "start": 0,
+    "end": 40,
+    "quote": "Openly identify the types of mental heal",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00056",
+    "doc_id": "2017_industry_improvement_0078",
+    "start": 0,
+    "end": 60,
+    "quote": "Empathy, Empathy, Empathy. We are not coding robots. Know yo",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00057",
+    "doc_id": "2017_industry_improvement_0080",
+    "start": 91,
+    "end": 147,
+    "quote": "at checking boxes; education to employees is still weak.",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00058",
+    "doc_id": "2017_industry_improvement_0080",
+    "start": 47,
+    "end": 107,
+    "quote": "isunderstood. While HR departments are good at checking boxe",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00059",
+    "doc_id": "2017_industry_improvement_0081",
+    "start": 0,
+    "end": 60,
+    "quote": "Employ, or contract, coaching with someone that has a backgr",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00060",
+    "doc_id": "2017_industry_improvement_0082",
+    "start": 0,
+    "end": 60,
+    "quote": "Make it feel safe(r) to discuss it. I always felt and assume",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00061",
+    "doc_id": "2017_industry_improvement_0083",
+    "start": 0,
+    "end": 60,
+    "quote": "Be more open about the conversation; make it part of a cultu",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00062",
+    "doc_id": "2017_industry_improvement_0084",
+    "start": 0,
+    "end": 60,
+    "quote": "Keep talking about it. The conversation is important for kee",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00063",
+    "doc_id": "2017_industry_improvement_0088",
+    "start": 159,
+    "end": 219,
+    "quote": "ience we share, the stigmas are so powerful that we can't op",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00064",
+    "doc_id": "2017_industry_improvement_0088",
+    "start": 197,
+    "end": 257,
+    "quote": "erful that we can't openly discuss the situation, demand bet",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00065",
+    "doc_id": "2017_industry_improvement_0092",
+    "start": 5,
+    "end": 64,
+    "quote": "about mental health benefits explicitly. Let employees know",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00066",
+    "doc_id": "2017_industry_improvement_0092",
+    "start": 116,
+    "end": 176,
+    "quote": "ures and reasonable accommodation. Actually make those reaso",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00067",
+    "doc_id": "2017_industry_improvement_0094",
+    "start": 0,
+    "end": 39,
+    "quote": "HR is not tech and they are not kind to",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00068",
+    "doc_id": "2017_industry_improvement_0096",
+    "start": 142,
+    "end": 172,
+    "quote": "t is just a lack of education.",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00069",
+    "doc_id": "2017_industry_improvement_0098",
+    "start": 0,
+    "end": 40,
+    "quote": "Education!  Education themselves about m",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00070",
+    "doc_id": "2017_industry_improvement_0100",
+    "start": 0,
+    "end": 60,
+    "quote": "I think they could talk about specific, common disorders mor",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00071",
+    "doc_id": "2017_industry_improvement_0101",
+    "start": 0,
+    "end": 40,
+    "quote": "identify people clusters, bullying, etc.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00072",
+    "doc_id": "2017_industry_improvement_0102",
+    "start": 0,
+    "end": 59,
+    "quote": "Be more ok with flexible work hours and conditions. Let the",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00073",
+    "doc_id": "2017_industry_improvement_0103",
+    "start": 0,
+    "end": 60,
+    "quote": "It is seen as decreasing the person's capacity to operate ef",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00074",
+    "doc_id": "2017_industry_improvement_0107",
+    "start": 0,
+    "end": 60,
+    "quote": "I think sometimes the tech industry creates isolation by def",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00075",
+    "doc_id": "2017_industry_improvement_0108",
+    "start": 0,
+    "end": 60,
+    "quote": "The values of the tech industry are very much focused on day",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00076",
+    "doc_id": "2017_industry_improvement_0110",
+    "start": 329,
+    "end": 363,
+    "quote": "they work with to destigmatise it.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00077",
+    "doc_id": "2017_industry_improvement_0110",
+    "start": 0,
+    "end": 54,
+    "quote": "Give managers training on how to help support people w",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00078",
+    "doc_id": "2017_industry_improvement_0110",
+    "start": 0,
+    "end": 45,
+    "quote": "Give managers training on how to help support",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00079",
+    "doc_id": "2017_industry_improvement_0113",
+    "start": 0,
+    "end": 60,
+    "quote": "Correct \"benevolent discrimination\" where someone \"just want",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00080",
+    "doc_id": "2017_industry_improvement_0114",
+    "start": 31,
+    "end": 91,
+    "quote": "st receive adequate training on coaching and providing a sec",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00081",
+    "doc_id": "2017_industry_improvement_0114",
+    "start": 0,
+    "end": 59,
+    "quote": "I think that people managers must receive adequate training",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00082",
+    "doc_id": "2017_industry_improvement_0115",
+    "start": 0,
+    "end": 60,
+    "quote": "I think there should be an inclusive way for mental health t",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00083",
+    "doc_id": "2017_industry_improvement_0116",
+    "start": 0,
+    "end": 58,
+    "quote": "Open to ideas, funded to support, too many aspergers jokes",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00084",
+    "doc_id": "2017_industry_improvement_0119",
+    "start": 0,
+    "end": 49,
+    "quote": "Reducing stigma would be great, but that's awfull",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00085",
+    "doc_id": "2017_industry_improvement_0120",
+    "start": 16,
+    "end": 43,
+    "quote": "o break through the stigma.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00086",
+    "doc_id": "2017_industry_improvement_0120",
+    "start": 0,
+    "end": 43,
+    "quote": "More education to break through the stigma.",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00087",
+    "doc_id": "2017_industry_improvement_0121",
+    "start": 0,
+    "end": 60,
+    "quote": "They could be flexible and understand that placing individua",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00088",
+    "doc_id": "2017_industry_improvement_0124",
+    "start": 0,
+    "end": 60,
+    "quote": "Free subscriptions to meditation apps (Headspace, Calm), and",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00089",
+    "doc_id": "2017_industry_improvement_0125",
+    "start": 325,
+    "end": 384,
+    "quote": "ployers OR those in leadership create a conversation around",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00090",
+    "doc_id": "2017_industry_improvement_0127",
+    "start": 423,
+    "end": 483,
+    "quote": "s, making employees aware of resources. being understanding.",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00091",
+    "doc_id": "2017_industry_improvement_0127",
+    "start": 395,
+    "end": 455,
+    "quote": "gainst them, having resources, making employees aware of res",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00092",
+    "doc_id": "2017_industry_improvement_0130",
+    "start": 0,
+    "end": 60,
+    "quote": "The tech industry often has a competitive, startup atmospher",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00093",
+    "doc_id": "2017_industry_improvement_0131",
+    "start": 0,
+    "end": 47,
+    "quote": "Better education and policies with an open cult",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00094",
+    "doc_id": "2017_industry_improvement_0136",
+    "start": 0,
+    "end": 45,
+    "quote": "Stop stigmatising mental health and taking it",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00095",
+    "doc_id": "2017_industry_improvement_0137",
+    "start": 0,
+    "end": 41,
+    "quote": "Simply understanding would go a long way.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00096",
+    "doc_id": "2017_industry_improvement_0139",
+    "start": 0,
+    "end": 60,
+    "quote": "More support and less stimulating environment (away from \"op",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00097",
+    "doc_id": "2017_industry_improvement_0140",
+    "start": 0,
+    "end": 60,
+    "quote": "we still have a suck it up it's just typing mindset as a pro",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00098",
+    "doc_id": "2017_industry_improvement_0143",
+    "start": 0,
+    "end": 60,
+    "quote": "I think the fact that this survey exists is a positive sign.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00099",
+    "doc_id": "2017_industry_improvement_0145",
+    "start": 40,
+    "end": 100,
+    "quote": "ear, on both sides. Managers and above should have the respo",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00100",
+    "doc_id": "2017_industry_improvement_0147",
+    "start": 68,
+    "end": 128,
+    "quote": "on't let it feel so taboo to take sick or vacation time when",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00101",
+    "doc_id": "2017_industry_improvement_0147",
+    "start": 20,
+    "end": 79,
+    "quote": "Make it clear that insurance covers treatment. Don't let it",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00102",
+    "doc_id": "2017_industry_improvement_0147",
+    "start": 0,
+    "end": 40,
+    "quote": "Talk about it more. Make it clear that i",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00103",
+    "doc_id": "2017_industry_improvement_0151",
+    "start": 54,
+    "end": 114,
+    "quote": "d to be open and unashamed about it and know that their empl",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00104",
+    "doc_id": "2017_industry_improvement_0152",
+    "start": 8,
+    "end": 40,
+    "quote": "out it more openly, educate more",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00105",
+    "doc_id": "2017_industry_improvement_0152",
+    "start": 0,
+    "end": 40,
+    "quote": "Speak about it more openly, educate more",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00106",
+    "doc_id": "2017_industry_improvement_0155",
+    "start": 0,
+    "end": 45,
+    "quote": "More resources, more acceptance, more convers",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00107",
+    "doc_id": "2017_industry_improvement_0156",
+    "start": 17,
+    "end": 77,
+    "quote": "hould be a lot more education on what a mental illness is, h",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00108",
+    "doc_id": "2017_industry_improvement_0157",
+    "start": 74,
+    "end": 133,
+    "quote": "emotion regulation training & prioritization of tasks so fo",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00109",
+    "doc_id": "2017_industry_improvement_0158",
+    "start": 0,
+    "end": 54,
+    "quote": "Talk about it openly. Talk about their issues, offer m",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00110",
+    "doc_id": "2017_industry_improvement_0158",
+    "start": 232,
+    "end": 259,
+    "quote": "e from regula \"sick-leave\")",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00111",
+    "doc_id": "2017_industry_improvement_0160",
+    "start": 0,
+    "end": 60,
+    "quote": "need to understand the impact of stress and anxiety, especia",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00112",
+    "doc_id": "2017_industry_improvement_0162",
+    "start": 0,
+    "end": 44,
+    "quote": "Something like company psychologist service.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00113",
+    "doc_id": "2017_industry_improvement_0163",
+    "start": 0,
+    "end": 60,
+    "quote": "I think open conversations are helpful.  Those can only happ",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00114",
+    "doc_id": "2017_industry_improvement_0166",
+    "start": 3,
+    "end": 63,
+    "quote": "ering mental health benefits in the first place, offering se",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00115",
+    "doc_id": "2017_industry_improvement_0167",
+    "start": 0,
+    "end": 50,
+    "quote": "Lower the stigma associated with mental health iss",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00116",
+    "doc_id": "2017_industry_improvement_0169",
+    "start": 0,
+    "end": 43,
+    "quote": "reduce stigma, raise awareness and training",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00117",
+    "doc_id": "2017_industry_improvement_0169",
+    "start": 15,
+    "end": 43,
+    "quote": "raise awareness and training",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00118",
+    "doc_id": "2017_industry_improvement_0171",
+    "start": 0,
+    "end": 59,
+    "quote": "I would like to see leaders set an example by sharing their",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00119",
+    "doc_id": "2017_industry_improvement_0172",
+    "start": 102,
+    "end": 162,
+    "quote": "companies were more aware of these problems and actively pro",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00120",
+    "doc_id": "2017_industry_improvement_0172",
+    "start": 182,
+    "end": 230,
+    "quote": "engagement it would benefit a great many people.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00121",
+    "doc_id": "2017_industry_improvement_0173",
+    "start": 22,
+    "end": 82,
+    "quote": "tience. Options for leave which let people take time and com",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00122",
+    "doc_id": "2017_industry_improvement_0176",
+    "start": 132,
+    "end": 158,
+    "quote": "about it and reduce stigma",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00123",
+    "doc_id": "2017_industry_improvement_0176",
+    "start": 3,
+    "end": 63,
+    "quote": "senior management / leadership shares their own struggles wi",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00124",
+    "doc_id": "2017_industry_improvement_0181",
+    "start": 141,
+    "end": 171,
+    "quote": "ompanies should be ashamed of.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00125",
+    "doc_id": "2017_industry_improvement_0182",
+    "start": 0,
+    "end": 59,
+    "quote": "Relaxation rooms, closed workspaces, accurate techspecs (if",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00126",
+    "doc_id": "2017_industry_improvement_0183",
+    "start": 0,
+    "end": 60,
+    "quote": "Better payment and less extra hours... it´s just about anxie",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00127",
+    "doc_id": "2017_industry_improvement_0184",
+    "start": 0,
+    "end": 44,
+    "quote": "depends on the particular illness I suppose.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00128",
+    "doc_id": "2017_industry_improvement_0187",
+    "start": 33,
+    "end": 89,
+    "quote": "hey can communicate openly, being trusted and understood",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00129",
+    "doc_id": "2017_industry_improvement_0190",
+    "start": 0,
+    "end": 60,
+    "quote": "The industry should start to pay more attention to mental he",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00130",
+    "doc_id": "2017_industry_improvement_0195",
+    "start": 0,
+    "end": 60,
+    "quote": "People at all levels need to realize it is normal and need t",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00131",
+    "doc_id": "2017_industry_improvement_0197",
+    "start": 57,
+    "end": 117,
+    "quote": "veryone should have insurance and accommodations for at leas",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00132",
+    "doc_id": "2017_industry_improvement_0197",
+    "start": 72,
+    "end": 130,
+    "quote": "have insurance and accommodations for at least a therapist",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00133",
+    "doc_id": "2017_industry_improvement_0198",
+    "start": 0,
+    "end": 60,
+    "quote": "I think most workplaces in tech just struggle with diversity",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00134",
+    "doc_id": "2017_industry_improvement_0200",
+    "start": 1,
+    "end": 61,
+    "quote": "ore education, less stigma, more flexible work conditions wo",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00135",
+    "doc_id": "2017_industry_improvement_0200",
+    "start": 0,
+    "end": 45,
+    "quote": "More education, less stigma, more flexible wo",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00136",
+    "doc_id": "2017_industry_improvement_0202",
+    "start": 0,
+    "end": 51,
+    "quote": "Flexibility, allowing people to work their own way.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00137",
+    "doc_id": "2017_industry_improvement_0204",
+    "start": 0,
+    "end": 59,
+    "quote": "In US tech start-ups should offer private healthcare (UK we",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00138",
+    "doc_id": "2017_industry_improvement_0205",
+    "start": 62,
+    "end": 122,
+    "quote": "to American medical insurance (preexisting issue, could lose",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00139",
+    "doc_id": "2017_industry_improvement_0206",
+    "start": 0,
+    "end": 60,
+    "quote": "I don't know much about the industry as a whole. From my fil",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00140",
+    "doc_id": "2017_industry_improvement_0207",
+    "start": 5,
+    "end": 63,
+    "quote": "support, with less stigma attached to it. Be more open and",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00141",
+    "doc_id": "2017_industry_improvement_0208",
+    "start": 0,
+    "end": 57,
+    "quote": "It's completely a taboo topic. I've read something on the",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00142",
+    "doc_id": "2017_industry_improvement_0211",
+    "start": 0,
+    "end": 60,
+    "quote": "I think the parts of the industry that acknowledge burnout a",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00143",
+    "doc_id": "2017_industry_improvement_0213",
+    "start": 0,
+    "end": 59,
+    "quote": "It a very competitive world, asking more and more each time",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00144",
+    "doc_id": "2017_industry_improvement_0214",
+    "start": 0,
+    "end": 48,
+    "quote": "Giving more information about possible problems.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00145",
+    "doc_id": "2017_industry_improvement_0218",
+    "start": 0,
+    "end": 44,
+    "quote": "The stigma seems to be going away (eg in Twi",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00146",
+    "doc_id": "2017_industry_improvement_0218",
+    "start": 176,
+    "end": 236,
+    "quote": "ould be more public awareness of effective treatment options",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00147",
+    "doc_id": "2017_industry_improvement_0219",
+    "start": 0,
+    "end": 60,
+    "quote": "There are so many issues, form supporting a “hero” culture t",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00148",
+    "doc_id": "2017_industry_improvement_0220",
+    "start": 0,
+    "end": 60,
+    "quote": "Recognizing that mental health for knowledge workers is as i",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00149",
+    "doc_id": "2017_industry_improvement_0221",
+    "start": 0,
+    "end": 60,
+    "quote": "It needs to be talked about more and people need to understa",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00150",
+    "doc_id": "2017_industry_improvement_0225",
+    "start": 0,
+    "end": 60,
+    "quote": "In the tech industry, clients and co-workers I told were sup",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00151",
+    "doc_id": "2017_industry_improvement_0230",
+    "start": 36,
+    "end": 96,
+    "quote": "continually. Remove stigma from discussing mental health. Gi",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00152",
+    "doc_id": "2017_industry_improvement_0230",
+    "start": 5,
+    "end": 65,
+    "quote": "about mental health openly and continually. Remove stigma fr",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00153",
+    "doc_id": "2017_industry_improvement_0231",
+    "start": 0,
+    "end": 58,
+    "quote": "Recognize it as no different than physical health support.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00154",
+    "doc_id": "2017_industry_improvement_0232",
+    "start": 0,
+    "end": 60,
+    "quote": "Team members will look out for eachother, but management cou",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00155",
+    "doc_id": "2017_industry_improvement_0233",
+    "start": 0,
+    "end": 60,
+    "quote": "I think there could be more discussion around it, and making",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00156",
+    "doc_id": "2017_industry_improvement_0234",
+    "start": 52,
+    "end": 94,
+    "quote": "s to inform company awareness and policies",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00157",
+    "doc_id": "2017_industry_improvement_0235",
+    "start": 0,
+    "end": 60,
+    "quote": "\\- decrease overall pressure and workload for employes\n- bet",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00158",
+    "doc_id": "2017_industry_improvement_0237",
+    "start": 0,
+    "end": 60,
+    "quote": "There should be less competition in promotions... Job evalua",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00159",
+    "doc_id": "2017_industry_improvement_0238",
+    "start": 397,
+    "end": 424,
+    "quote": "sources without any stigma.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00160",
+    "doc_id": "2017_industry_improvement_0238",
+    "start": 375,
+    "end": 424,
+    "quote": "ve access to needed resources without any stigma.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00161",
+    "doc_id": "2017_industry_improvement_0239",
+    "start": 0,
+    "end": 40,
+    "quote": "Openly offer more support and make it mo",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00162",
+    "doc_id": "2017_industry_improvement_0240",
+    "start": 261,
+    "end": 321,
+    "quote": "re has to be proper training and awareness for this in the w",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00163",
+    "doc_id": "2017_industry_improvement_0241",
+    "start": 0,
+    "end": 60,
+    "quote": "To much hate directed towards people with mental illness, es",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00164",
+    "doc_id": "2017_industry_improvement_0244",
+    "start": 41,
+    "end": 101,
+    "quote": "ssor levels, assure training for managers and senior leaders",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00165",
+    "doc_id": "2017_industry_improvement_0244",
+    "start": 54,
+    "end": 102,
+    "quote": "assure training for managers and senior leaders.",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00166",
+    "doc_id": "2017_industry_improvement_0246",
+    "start": 124,
+    "end": 184,
+    "quote": "ecause of shame and stigma. They should value and model vuln",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00167",
+    "doc_id": "2017_industry_improvement_0246",
+    "start": 0,
+    "end": 60,
+    "quote": "They should express awareness of mental health issues and th",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00168",
+    "doc_id": "2017_industry_improvement_0248",
+    "start": 0,
+    "end": 60,
+    "quote": "some are supportive and have systems in place to support emp",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00169",
+    "doc_id": "2017_industry_improvement_0249",
+    "start": 0,
+    "end": 60,
+    "quote": "Better understanding of how the issues can manifest in the w",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00170",
+    "doc_id": "2017_industry_improvement_0250",
+    "start": 0,
+    "end": 47,
+    "quote": "Reduce unrealistic deadlines that cause stress.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00171",
+    "doc_id": "2017_industry_improvement_0252",
+    "start": 34,
+    "end": 92,
+    "quote": "what mental health resources, benefits, etc are available.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00172",
+    "doc_id": "2017_industry_improvement_0255",
+    "start": 0,
+    "end": 49,
+    "quote": "Fuck the taboo over.  Make it have equal weightin",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00173",
+    "doc_id": "2017_industry_improvement_0255",
+    "start": 234,
+    "end": 293,
+    "quote": "d line on it.  Make education programmes available, perhaps",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00174",
+    "doc_id": "2017_industry_improvement_0255",
+    "start": 289,
+    "end": 318,
+    "quote": "haps compulsory for managers.",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00175",
+    "doc_id": "2017_industry_improvement_0261",
+    "start": 0,
+    "end": 60,
+    "quote": "There have been great strides recently, but if employees/ co",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00176",
+    "doc_id": "2017_industry_improvement_0264",
+    "start": 0,
+    "end": 59,
+    "quote": "Work to remove the stigma; let emloyees know it's cool to t",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00177",
+    "doc_id": "2017_industry_improvement_0264",
+    "start": 38,
+    "end": 98,
+    "quote": "s know it's cool to talk about it and remove the fear of hav",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00178",
+    "doc_id": "2017_industry_improvement_0265",
+    "start": 0,
+    "end": 60,
+    "quote": "Just treat it the same as physical health and make big effor",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00179",
+    "doc_id": "2017_industry_improvement_0267",
+    "start": 0,
+    "end": 41,
+    "quote": "allow people to breathe, fail, and learn.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00180",
+    "doc_id": "2017_industry_improvement_0271",
+    "start": 0,
+    "end": 60,
+    "quote": "Less emphasis on always being on and always working.  Less e",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00181",
+    "doc_id": "2017_industry_improvement_0272",
+    "start": 84,
+    "end": 144,
+    "quote": "ental health norms. Educate on what those types of disorders",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00182",
+    "doc_id": "2017_industry_improvement_0273",
+    "start": 0,
+    "end": 59,
+    "quote": "I think as it becomes more visible and people are learning,",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00183",
+    "doc_id": "2017_industry_improvement_0274",
+    "start": 0,
+    "end": 60,
+    "quote": "we need care and support and open environment to discuss. pe",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00184",
+    "doc_id": "2017_industry_improvement_0275",
+    "start": 0,
+    "end": 60,
+    "quote": "My current employer is great and very supportive with my ill",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00185",
+    "doc_id": "2017_industry_improvement_0277",
+    "start": 153,
+    "end": 213,
+    "quote": "e more forward with educational resources and making clear w",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00186",
+    "doc_id": "2017_industry_improvement_0277",
+    "start": 165,
+    "end": 224,
+    "quote": "rd with educational resources and making clear what options",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00187",
+    "doc_id": "2017_industry_improvement_0278",
+    "start": 16,
+    "end": 76,
+    "quote": "out mental health.  Educate people managers to be more aware",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00188",
+    "doc_id": "2017_industry_improvement_0278",
+    "start": 31,
+    "end": 91,
+    "quote": "th.  Educate people managers to be more aware of mental heal",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00189",
+    "doc_id": "2017_industry_improvement_0279",
+    "start": 0,
+    "end": 60,
+    "quote": "IT/Software companies tend to be a bit better than other sec",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00190",
+    "doc_id": "2017_industry_improvement_0281",
+    "start": 0,
+    "end": 40,
+    "quote": "Openly listening to employees issues and",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00191",
+    "doc_id": "2017_industry_improvement_0286",
+    "start": 150,
+    "end": 209,
+    "quote": "retty strong social stigma on mental illness so I dont know",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00192",
+    "doc_id": "2017_industry_improvement_0289",
+    "start": 0,
+    "end": 60,
+    "quote": "They need to know that we have an issue like they have their",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00193",
+    "doc_id": "2017_industry_improvement_0292",
+    "start": 0,
+    "end": 48,
+    "quote": "Increase awareness with annual talk about mental",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00194",
+    "doc_id": "2017_industry_improvement_0293",
+    "start": 12,
+    "end": 72,
+    "quote": "effort into raising awareness for this leading cause of deat",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00195",
+    "doc_id": "2017_industry_improvement_0295",
+    "start": 0,
+    "end": 59,
+    "quote": "Stop treating some issues (ADHD, Autism-spectrum disorders)",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00196",
+    "doc_id": "2017_industry_improvement_0297",
+    "start": 0,
+    "end": 60,
+    "quote": "Encouraging mental health as a valid reason to take a day of",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00197",
+    "doc_id": "2017_industry_improvement_0298",
+    "start": 5,
+    "end": 65,
+    "quote": "nk overall wellness education to be forefront in the minds o",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00198",
+    "doc_id": "2017_industry_improvement_0299",
+    "start": 0,
+    "end": 47,
+    "quote": "Simple awareness of, acknowledgement of, and sh",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00199",
+    "doc_id": "2017_industry_improvement_0302",
+    "start": 62,
+    "end": 122,
+    "quote": "nt options, without stigma, in line with similar for physica",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00200",
+    "doc_id": "2017_industry_improvement_0302",
+    "start": 13,
+    "end": 73,
+    "quote": "on of mental health coverage, issues, and treatment options,",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00201",
+    "doc_id": "2017_industry_improvement_0303",
+    "start": 0,
+    "end": 60,
+    "quote": "Diversify beyond Silicon Valley and its societal values, whi",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00202",
+    "doc_id": "2017_industry_improvement_0304",
+    "start": 51,
+    "end": 109,
+    "quote": "To help reduce the stigma and reinforce how prevalent they",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00203",
+    "doc_id": "2017_industry_improvement_0304",
+    "start": 0,
+    "end": 45,
+    "quote": "Hold trainings to normalize mental health iss",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00204",
+    "doc_id": "2017_industry_improvement_0306",
+    "start": 9,
+    "end": 69,
+    "quote": "clear mental health policy that is well known by all.  Provi",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00205",
+    "doc_id": "2017_industry_improvement_0310",
+    "start": 0,
+    "end": 59,
+    "quote": "The tech industry fails to address mental health adequately",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00206",
+    "doc_id": "2017_industry_improvement_0311",
+    "start": 0,
+    "end": 60,
+    "quote": "I think competition and ego drives a lot of people to priori",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00207",
+    "doc_id": "2017_industry_improvement_0312",
+    "start": 0,
+    "end": 45,
+    "quote": "Less stigmatism, and more understanding. Bett",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00208",
+    "doc_id": "2017_industry_improvement_0313",
+    "start": 39,
+    "end": 89,
+    "quote": "n, work to decrease stigma surrounding such issues",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00209",
+    "doc_id": "2017_industry_improvement_0314",
+    "start": 5,
+    "end": 64,
+    "quote": "could offer better benefits and estimate timelines better (",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00210",
+    "doc_id": "2017_industry_improvement_0315",
+    "start": 0,
+    "end": 60,
+    "quote": "Society as a whole doesn't understand or support mental illn",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00211",
+    "doc_id": "2017_industry_improvement_0318",
+    "start": 0,
+    "end": 59,
+    "quote": "I think a lot more conversation and openness- employers and",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00212",
+    "doc_id": "2017_industry_improvement_0320",
+    "start": 7,
+    "end": 66,
+    "quote": "there's not enough awareness around mental health issues in",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00213",
+    "doc_id": "2017_industry_improvement_0324",
+    "start": 0,
+    "end": 54,
+    "quote": "Make it clear that there is no punishment or reprisal.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00214",
+    "doc_id": "2017_industry_improvement_0325",
+    "start": 16,
+    "end": 74,
+    "quote": "to have services / benefits available. It's about actively",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00215",
+    "doc_id": "2017_industry_improvement_0328",
+    "start": 0,
+    "end": 60,
+    "quote": "A work place culture that respects personal life is most imp",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00216",
+    "doc_id": "2017_industry_improvement_0330",
+    "start": 0,
+    "end": 60,
+    "quote": "Employers need to make a real effort to support their employ",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00217",
+    "doc_id": "2017_industry_improvement_0332",
+    "start": 0,
+    "end": 60,
+    "quote": "maybe stop with the \"indestructible tech guys\" myth, show th",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00218",
+    "doc_id": "2017_industry_improvement_0333",
+    "start": 32,
+    "end": 92,
+    "quote": "ustry don't like to talk about it. That makes it difficult t",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00219",
+    "doc_id": "2017_industry_improvement_0334",
+    "start": 0,
+    "end": 60,
+    "quote": "Make explicit effort to gauge if employees have ongoing issu",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00220",
+    "doc_id": "2017_industry_improvement_0335",
+    "start": 0,
+    "end": 60,
+    "quote": "Allow for recognition of crisis days , allow working from ho",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00221",
+    "doc_id": "2017_industry_improvement_0337",
+    "start": 0,
+    "end": 60,
+    "quote": "less deadlines and they should understand work is always goi",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00222",
+    "doc_id": "2017_industry_improvement_0340",
+    "start": 0,
+    "end": 60,
+    "quote": "Good question.  Maybe they could make it more supportive for",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00223",
+    "doc_id": "2017_industry_improvement_0345",
+    "start": 0,
+    "end": 60,
+    "quote": "Treat it essentially the same as physical health issues.  Ma",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00224",
+    "doc_id": "2017_industry_improvement_0350",
+    "start": 7,
+    "end": 59,
+    "quote": "discuss and provide resources on metal health issues",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00225",
+    "doc_id": "2017_industry_improvement_0350",
+    "start": 0,
+    "end": 39,
+    "quote": "Openly discuss and provide resources on",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00226",
+    "doc_id": "2017_industry_improvement_0351",
+    "start": 0,
+    "end": 53,
+    "quote": "Talking more openly and normalising openness and disc",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00227",
+    "doc_id": "2017_industry_improvement_0352",
+    "start": 0,
+    "end": 60,
+    "quote": "First of all learning about it, and then talking more with h",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00228",
+    "doc_id": "2017_industry_improvement_0356",
+    "start": 0,
+    "end": 53,
+    "quote": "less crunch, more time to do non-work related things.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00229",
+    "doc_id": "2017_industry_improvement_0361",
+    "start": 0,
+    "end": 60,
+    "quote": "Industry-wide I still don't see it talked about much outside",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00230",
+    "doc_id": "2017_industry_improvement_0364",
+    "start": 0,
+    "end": 47,
+    "quote": "Talk about it openly and often. Offer services.",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00231",
+    "doc_id": "2017_industry_improvement_0365",
+    "start": 5,
+    "end": 63,
+    "quote": "have a base health insurance model. This applies mostly to",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00232",
+    "doc_id": "2017_industry_improvement_0367",
+    "start": 146,
+    "end": 206,
+    "quote": "lack, mental health benefits are often and openly discussed,",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00233",
+    "doc_id": "2017_industry_improvement_0367",
+    "start": 169,
+    "end": 229,
+    "quote": "efits are often and openly discussed, both in-patient and ou",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00234",
+    "doc_id": "2017_industry_improvement_0368",
+    "start": 0,
+    "end": 40,
+    "quote": "Educate employees about mental health an",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00235",
+    "doc_id": "2017_industry_improvement_0368",
+    "start": 276,
+    "end": 336,
+    "quote": "ier to discuss with managers. Encourage people to take menta",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00236",
+    "doc_id": "2017_industry_improvement_0370",
+    "start": 0,
+    "end": 60,
+    "quote": "I think the more open we are about mental health, the better",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00237",
+    "doc_id": "2017_industry_improvement_0372",
+    "start": 0,
+    "end": 39,
+    "quote": "Talk about it, include it in healthcare",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00238",
+    "doc_id": "2017_industry_improvement_0373",
+    "start": 0,
+    "end": 53,
+    "quote": "We have a reasonable health system in the Netherlands",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00239",
+    "doc_id": "2017_industry_improvement_0383",
+    "start": 48,
+    "end": 108,
+    "quote": "ation and away from stigma. More actively discuss treatment.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00240",
+    "doc_id": "2017_industry_improvement_0383",
+    "start": 24,
+    "end": 84,
+    "quote": "Drive discussion on education and away from stigma. More act",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00241",
+    "doc_id": "2017_industry_improvement_0383",
+    "start": 98,
+    "end": 157,
+    "quote": "treatment. Improve benefits in this space. Ensure insurance",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00242",
+    "doc_id": "2017_industry_improvement_0383",
+    "start": 0,
+    "end": 56,
+    "quote": "Discuss it more openly. Drive discussion on education an",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00243",
+    "doc_id": "2017_industry_improvement_0384",
+    "start": 48,
+    "end": 108,
+    "quote": "disorders on health coverage and create campaigns to encoura",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00244",
+    "doc_id": "2017_industry_improvement_0384",
+    "start": 118,
+    "end": 161,
+    "quote": "to get treatment or openly talk about those",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00245",
+    "doc_id": "2017_industry_improvement_0385",
+    "start": 0,
+    "end": 39,
+    "quote": "talk about it more.  physical health is",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00246",
+    "doc_id": "2017_industry_improvement_0386",
+    "start": 0,
+    "end": 60,
+    "quote": "Assurance from companies that anonymity and full support wil",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00247",
+    "doc_id": "2017_industry_improvement_0388",
+    "start": 0,
+    "end": 43,
+    "quote": "Start caring and promote mental health care",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00248",
+    "doc_id": "2017_industry_improvement_0393",
+    "start": 0,
+    "end": 58,
+    "quote": "More openness and awareness of health benefits (insurance,",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00249",
+    "doc_id": "2017_industry_improvement_0393",
+    "start": 18,
+    "end": 77,
+    "quote": "awareness of health benefits (insurance, wellness programs,",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00250",
+    "doc_id": "2017_industry_improvement_0396",
+    "start": 94,
+    "end": 154,
+    "quote": "in the same type of leave reason. Also it's important to hav",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00251",
+    "doc_id": "2017_industry_improvement_0398",
+    "start": 127,
+    "end": 187,
+    "quote": "d compassion) or as resources (which produce profit). It's h",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00252",
+    "doc_id": "2017_industry_improvement_0398",
+    "start": 645,
+    "end": 704,
+    "quote": "team leads talking openly about their mental health can res",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00253",
+    "doc_id": "2017_industry_improvement_0402",
+    "start": 0,
+    "end": 53,
+    "quote": "Continue challenging stereotypes around mental health",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00254",
+    "doc_id": "2017_industry_improvement_0404",
+    "start": 0,
+    "end": 60,
+    "quote": "Often emphasis is on results only. If anything is in the way",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00255",
+    "doc_id": "2017_industry_improvement_0405",
+    "start": 0,
+    "end": 60,
+    "quote": "Development of more support groups. I feel that this would g",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00256",
+    "doc_id": "2017_industry_improvement_0406",
+    "start": 0,
+    "end": 60,
+    "quote": "Don't wait for an employee to bring up a problem. Be proacti",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00257",
+    "doc_id": "2017_industry_improvement_0409",
+    "start": 0,
+    "end": 59,
+    "quote": "Recognize the existence of mental health issues and provide",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00258",
+    "doc_id": "2017_industry_improvement_0411",
+    "start": 0,
+    "end": 59,
+    "quote": "I doubt there is anything that could be done that would let",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00259",
+    "doc_id": "2017_industry_improvement_0414",
+    "start": 0,
+    "end": 60,
+    "quote": "First: acknowledge it, and that it affects us. The hero-work",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00260",
+    "doc_id": "2017_industry_improvement_0417",
+    "start": 0,
+    "end": 59,
+    "quote": "Reducing workplace toxicity (esp. ableism); reduce needless",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00261",
+    "doc_id": "2017_industry_improvement_0419",
+    "start": 0,
+    "end": 43,
+    "quote": "Say openly that \"sick\" days can be used for",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00262",
+    "doc_id": "2017_industry_improvement_0420",
+    "start": 0,
+    "end": 59,
+    "quote": "Make it easier for managers to provide adjustments for thos",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00263",
+    "doc_id": "2017_industry_improvement_0422",
+    "start": 0,
+    "end": 60,
+    "quote": "Emphasise work-life balance, de-emphasise the \"hero\" stories",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00264",
+    "doc_id": "2017_industry_improvement_0423",
+    "start": 0,
+    "end": 47,
+    "quote": "Remove stigma and negative consequences of shar",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00265",
+    "doc_id": "2017_industry_improvement_0425",
+    "start": 0,
+    "end": 39,
+    "quote": "Train manager to recognise early signs,",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00266",
+    "doc_id": "2017_industry_improvement_0425",
+    "start": 0,
+    "end": 46,
+    "quote": "Train manager to recognise early signs, change",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00267",
+    "doc_id": "2017_industry_improvement_0426",
+    "start": 0,
+    "end": 48,
+    "quote": "Embrace awareness of common mental health issues",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00268",
+    "doc_id": "2017_industry_improvement_0428",
+    "start": 131,
+    "end": 191,
+    "quote": "l health to be very openly discussed and supported in the ge",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00269",
+    "doc_id": "2017_industry_improvement_0430",
+    "start": 0,
+    "end": 59,
+    "quote": "First off, I think it's really hit-or-miss. Some places are",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00270",
+    "doc_id": "2017_industry_improvement_0432",
+    "start": 0,
+    "end": 50,
+    "quote": "Kill all rockstars (half kidding) (but only half).",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00271",
+    "doc_id": "2017_industry_improvement_0433",
+    "start": 148,
+    "end": 208,
+    "quote": "tal illness, remove stigmas, do not encourage crunch time/ov",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00272",
+    "doc_id": "2017_industry_improvement_0433",
+    "start": 73,
+    "end": 133,
+    "quote": "ules) as a standard benefit, provide more explicit medical c",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00273",
+    "doc_id": "2017_industry_improvement_0434",
+    "start": 0,
+    "end": 60,
+    "quote": "Give people room for own decisions and a digital quote in ma",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00274",
+    "doc_id": "2017_industry_improvement_0435",
+    "start": 177,
+    "end": 223,
+    "quote": "Work with people to accommodate health issues.",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00275",
+    "doc_id": "2017_industry_improvement_0438",
+    "start": 103,
+    "end": 163,
+    "quote": "help, formation for managers and like to better understand t",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00276",
+    "doc_id": "2017_industry_improvement_0442",
+    "start": 82,
+    "end": 110,
+    "quote": "think of them as a resource.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00277",
+    "doc_id": "2017_industry_improvement_0443",
+    "start": 60,
+    "end": 120,
+    "quote": "ible schedules will benefit all employees, but will especial",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00278",
+    "doc_id": "2017_industry_improvement_0444",
+    "start": 0,
+    "end": 53,
+    "quote": "Provide support (at all) and publicise it internally.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00279",
+    "doc_id": "2017_industry_improvement_0445",
+    "start": 0,
+    "end": 45,
+    "quote": "Treat as normal as occasional cold / sickness",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00280",
+    "doc_id": "2017_industry_improvement_0446",
+    "start": 0,
+    "end": 59,
+    "quote": "As burnout is becoming a well known problem, It seems to me",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00281",
+    "doc_id": "2017_industry_improvement_0447",
+    "start": 0,
+    "end": 60,
+    "quote": "Consider mental health a part of overall physical health. Th",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00282",
+    "doc_id": "2017_industry_improvement_0449",
+    "start": 0,
+    "end": 60,
+    "quote": "Provide preventive doctor appointments like they do with chi",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00283",
+    "doc_id": "2017_industry_improvement_0452",
+    "start": 50,
+    "end": 109,
+    "quote": "and provide better benefits. Smaller ones have to rely on h",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00284",
+    "doc_id": "2017_industry_improvement_0458",
+    "start": 0,
+    "end": 59,
+    "quote": "more communication - I would say basically the whole system",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00285",
+    "doc_id": "2017_industry_improvement_0459",
+    "start": 0,
+    "end": 60,
+    "quote": "Openness about the issues, killing the start-up culture of o",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00286",
+    "doc_id": "2017_industry_improvement_0461",
+    "start": 0,
+    "end": 60,
+    "quote": "hold it in the same regard as physical health. Don't discrim",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00287",
+    "doc_id": "2017_industry_improvement_0462",
+    "start": 0,
+    "end": 43,
+    "quote": "More resources and third-party expert help.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00288",
+    "doc_id": "2017_industry_improvement_0463",
+    "start": 0,
+    "end": 60,
+    "quote": "It's getting better, but too much hinges on speed (to market",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00289",
+    "doc_id": "2017_industry_improvement_0466",
+    "start": 0,
+    "end": 60,
+    "quote": "Like the rest of the US, the industry treats mental health l",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00290",
+    "doc_id": "2017_industry_improvement_0467",
+    "start": 0,
+    "end": 39,
+    "quote": "Educate and inform the workforce. Place",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00291",
+    "doc_id": "2017_industry_improvement_0468",
+    "start": 15,
+    "end": 75,
+    "quote": "ness and discourage stigma - this should come from upper man",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00292",
+    "doc_id": "2017_industry_improvement_0468",
+    "start": 0,
+    "end": 50,
+    "quote": "Encourage awareness and discourage stigma - this s",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00293",
+    "doc_id": "2017_industry_improvement_0469",
+    "start": 187,
+    "end": 221,
+    "quote": "or ask for help and accommodation.",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00294",
+    "doc_id": "2017_industry_improvement_0471",
+    "start": 0,
+    "end": 60,
+    "quote": "We should encourage employees to have days to recover mental",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00295",
+    "doc_id": "2017_industry_improvement_0473",
+    "start": 7,
+    "end": 66,
+    "quote": "e to work to remove stigma. Create a safe place for workers",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00296",
+    "doc_id": "2017_industry_improvement_0476",
+    "start": 6,
+    "end": 66,
+    "quote": "stions asked health insurance coverage for mental health. No",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00297",
+    "doc_id": "2017_industry_improvement_0477",
+    "start": 31,
+    "end": 57,
+    "quote": "es of support, less stigma",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00298",
+    "doc_id": "2017_industry_improvement_0477",
+    "start": 0,
+    "end": 45,
+    "quote": "more awareness,more clear avenues of support,",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00299",
+    "doc_id": "2017_industry_improvement_0478",
+    "start": 10,
+    "end": 70,
+    "quote": "verall shift in the stigma surrounding mental health as less",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00300",
+    "doc_id": "2017_industry_improvement_0478",
+    "start": 129,
+    "end": 189,
+    "quote": "g and making others aware of mental health issues have helpe",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00301",
+    "doc_id": "2017_industry_improvement_0478",
+    "start": 93,
+    "end": 153,
+    "quote": "e a long way to go. Openly discussing and making others awar",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00302",
+    "doc_id": "2017_industry_improvement_0481",
+    "start": 0,
+    "end": 44,
+    "quote": "The stigma is pervasive/societal, but encour",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00303",
+    "doc_id": "2017_industry_improvement_0484",
+    "start": 0,
+    "end": 60,
+    "quote": "acknowledging there are many people drawn to tech for many r",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00304",
+    "doc_id": "2017_industry_improvement_0486",
+    "start": 108,
+    "end": 168,
+    "quote": "ce of mental health resources when discussing health plans w",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00305",
+    "doc_id": "2017_industry_improvement_0487",
+    "start": 162,
+    "end": 222,
+    "quote": "that are covered by benefits as you would to any other disab",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00306",
+    "doc_id": "2017_industry_improvement_0487",
+    "start": 0,
+    "end": 40,
+    "quote": "Talk about it. Treat it like any other f",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00307",
+    "doc_id": "2017_industry_improvement_0491",
+    "start": 164,
+    "end": 224,
+    "quote": "st challenge is the stigma. Even places that offer mental he",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00308",
+    "doc_id": "2017_industry_improvement_0491",
+    "start": 219,
+    "end": 279,
+    "quote": "al health care as a benefit don't do a great job of communic",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00309",
+    "doc_id": "2017_industry_improvement_0498",
+    "start": 92,
+    "end": 151,
+    "quote": ") or make a central resource of \"Here are some great mental",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00310",
+    "doc_id": "2017_industry_improvement_0499",
+    "start": 0,
+    "end": 58,
+    "quote": "Eliminate bro culture. Become more accepting of all people",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00311",
+    "doc_id": "2017_industry_improvement_0500",
+    "start": 0,
+    "end": 47,
+    "quote": "End the stigma! Make it easy for people to seek",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00312",
+    "doc_id": "2017_industry_improvement_0502",
+    "start": 0,
+    "end": 42,
+    "quote": "Destigmatize discussing and getting therap",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00313",
+    "doc_id": "2017_industry_improvement_0503",
+    "start": 0,
+    "end": 60,
+    "quote": "Be much more open, provide proper policies to discuss proced",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00314",
+    "doc_id": "2017_industry_improvement_0504",
+    "start": 0,
+    "end": 60,
+    "quote": "I think there are lots of people in tech who could use assis",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00315",
+    "doc_id": "2017_industry_improvement_0508",
+    "start": 37,
+    "end": 97,
+    "quote": "s for all. Not just talk about it, but build that into the c",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00316",
+    "doc_id": "2017_industry_improvement_0512",
+    "start": 109,
+    "end": 154,
+    "quote": "ical health, family leave, bereavement, etc.)",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00317",
+    "doc_id": "2017_industry_improvement_0514",
+    "start": 0,
+    "end": 59,
+    "quote": "Awareness, kill the stigma, a chemical balance in the brain",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00318",
+    "doc_id": "2017_industry_improvement_0514",
+    "start": 0,
+    "end": 40,
+    "quote": "Awareness, kill the stigma, a chemical b",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00319",
+    "doc_id": "2017_industry_improvement_0515",
+    "start": 133,
+    "end": 159,
+    "quote": "alleviate a lot of strain.",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00320",
+    "doc_id": "2017_industry_improvement_0516",
+    "start": 0,
+    "end": 40,
+    "quote": "Talk about it more. Be more open and dir",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00321",
+    "doc_id": "2017_industry_improvement_0520",
+    "start": 0,
+    "end": 58,
+    "quote": "accomodation for folk with ADHD, which i know there a ton.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00322",
+    "doc_id": "2017_industry_improvement_0522",
+    "start": 0,
+    "end": 40,
+    "quote": "Talk about it more so as to be open abou",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00323",
+    "doc_id": "2017_industry_improvement_0523",
+    "start": 0,
+    "end": 60,
+    "quote": "I think no employers do very well in this area, as America a",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00324",
+    "doc_id": "2017_industry_improvement_0524",
+    "start": 121,
+    "end": 174,
+    "quote": "d to get rid of the stigma surrounding mental issues.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00325",
+    "doc_id": "2017_industry_improvement_0525",
+    "start": 0,
+    "end": 60,
+    "quote": "Encourage employees to have non-work time - so much of the i",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00326",
+    "doc_id": "2017_industry_improvement_0527",
+    "start": 0,
+    "end": 60,
+    "quote": "Avoiding heavy workloads and providing paid time off to spen",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00327",
+    "doc_id": "2017_industry_improvement_0528",
+    "start": 69,
+    "end": 129,
+    "quote": "e cool thing to do. Openly admit to feelings of anxiety or f",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00328",
+    "doc_id": "2017_industry_improvement_0529",
+    "start": 63,
+    "end": 122,
+    "quote": "ent without fear of stigma or other negative repercussions.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00329",
+    "doc_id": "2017_industry_improvement_0529",
+    "start": 0,
+    "end": 54,
+    "quote": "Talk about it openly and make it known that you can se",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00330",
+    "doc_id": "2017_industry_improvement_0531",
+    "start": 0,
+    "end": 60,
+    "quote": "Understand that we're a lot of (mostly) very intense perfect",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00331",
+    "doc_id": "2017_industry_improvement_0532",
+    "start": 134,
+    "end": 193,
+    "quote": "you are expected to leave your problems outside the door of",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00332",
+    "doc_id": "2017_industry_improvement_0533",
+    "start": 201,
+    "end": 261,
+    "quote": "re (whether that be resources to access or actual stipends t",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00333",
+    "doc_id": "2017_industry_improvement_0534",
+    "start": 0,
+    "end": 59,
+    "quote": "Flexible hours, better work planning, more focus on support",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00334",
+    "doc_id": "2017_industry_improvement_0536",
+    "start": 47,
+    "end": 82,
+    "quote": "tal health and less stigmatization.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00335",
+    "doc_id": "2017_industry_improvement_0537",
+    "start": 0,
+    "end": 60,
+    "quote": "Respecting work/life balance would be a big first step. Past",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00336",
+    "doc_id": "2017_industry_improvement_0539",
+    "start": 26,
+    "end": 86,
+    "quote": "y* is at least more aware of it than other industries with w",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00337",
+    "doc_id": "2017_industry_improvement_0540",
+    "start": 0,
+    "end": 56,
+    "quote": "Call out health benefits and treatment options as a part",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00338",
+    "doc_id": "2017_industry_improvement_0540",
+    "start": 293,
+    "end": 353,
+    "quote": "ysical health. Talk openly about how mental health, stress r",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00339",
+    "doc_id": "2017_industry_improvement_0541",
+    "start": 0,
+    "end": 60,
+    "quote": "Offer scheduled group discussion on the matter, with options",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00340",
+    "doc_id": "2017_industry_improvement_0542",
+    "start": 0,
+    "end": 59,
+    "quote": "I'd like to see more open discussion about the relationship",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00341",
+    "doc_id": "2017_industry_improvement_0543",
+    "start": 14,
+    "end": 74,
+    "quote": "just keep providing benefits and making accommodations for p",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00342",
+    "doc_id": "2017_industry_improvement_0543",
+    "start": 34,
+    "end": 80,
+    "quote": "benefits and making accommodations for people.",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00343",
+    "doc_id": "2017_industry_improvement_0544",
+    "start": 4,
+    "end": 63,
+    "quote": "rid of this stupid stigma attached to it. My company is fan",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00344",
+    "doc_id": "2017_industry_improvement_0546",
+    "start": 0,
+    "end": 60,
+    "quote": "Opened and support when people are suffering. To accept ment",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00345",
+    "doc_id": "2017_industry_improvement_0549",
+    "start": 17,
+    "end": 77,
+    "quote": "uld be some sort of training or education around mental heal",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00346",
+    "doc_id": "2017_industry_improvement_0550",
+    "start": 19,
+    "end": 79,
+    "quote": "less explanations.  EAPs.  Flexible schedules and work locat",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00347",
+    "doc_id": "2017_industry_improvement_0551",
+    "start": 213,
+    "end": 273,
+    "quote": "ek to reduce health insurance plan costs, and as more and mo",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00348",
+    "doc_id": "2017_industry_improvement_0556",
+    "start": 0,
+    "end": 60,
+    "quote": "I hope that other companies are doing things like mine - all",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00349",
+    "doc_id": "2017_industry_improvement_0560",
+    "start": 0,
+    "end": 60,
+    "quote": "I think we talk a big game of being supportive of mental hea",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00350",
+    "doc_id": "2017_industry_improvement_0562",
+    "start": 122,
+    "end": 182,
+    "quote": "lready difficult to talk about it, so there should be a safe",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00351",
+    "doc_id": "2017_industry_improvement_0566",
+    "start": 0,
+    "end": 60,
+    "quote": "Overcome the \"sleep is for the weak\" and \"I eat stress for b",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00352",
+    "doc_id": "2017_industry_improvement_0567",
+    "start": 62,
+    "end": 116,
+    "quote": "getting rid of the stigma surrounding discussing them.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00353",
+    "doc_id": "2017_industry_improvement_0567",
+    "start": 0,
+    "end": 60,
+    "quote": "We need to increase awareness of mental illnesses and work a",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00354",
+    "doc_id": "2017_industry_improvement_0569",
+    "start": 0,
+    "end": 60,
+    "quote": "Be more understanding and empathetic towards the complicatio",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00355",
+    "doc_id": "2017_industry_improvement_0570",
+    "start": 0,
+    "end": 60,
+    "quote": "Offer assurances that people could get help and possibly eve",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00356",
+    "doc_id": "2017_industry_improvement_0571",
+    "start": 79,
+    "end": 138,
+    "quote": "If an employer is unaware of the issue, they may assume the",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00357",
+    "doc_id": "2017_industry_improvement_0572",
+    "start": 0,
+    "end": 42,
+    "quote": "Raise awareness, be open, support affected",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00358",
+    "doc_id": "2017_industry_improvement_0574",
+    "start": 0,
+    "end": 59,
+    "quote": "Better health care coverage, providing alternate work arran",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00359",
+    "doc_id": "2017_industry_improvement_0576",
+    "start": 140,
+    "end": 200,
+    "quote": "sides. Full medical benefits, including therapy. Also, an Em",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00360",
+    "doc_id": "2017_industry_improvement_0577",
+    "start": 0,
+    "end": 60,
+    "quote": "I think we do OK. That said, I think we're demographically p",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00361",
+    "doc_id": "2017_industry_improvement_0581",
+    "start": 4,
+    "end": 58,
+    "quote": "al health first aid training. Talking about it openly.",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00362",
+    "doc_id": "2017_industry_improvement_0581",
+    "start": 31,
+    "end": 58,
+    "quote": "g. Talking about it openly.",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00363",
+    "doc_id": "2017_industry_improvement_0582",
+    "start": 0,
+    "end": 59,
+    "quote": "Oh gosh, that's a huge question. Mainly be kind and patient",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00364",
+    "doc_id": "2017_industry_improvement_0583",
+    "start": 0,
+    "end": 40,
+    "quote": "Train line managers to handle it, and ha",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00365",
+    "doc_id": "2017_industry_improvement_0583",
+    "start": 171,
+    "end": 198,
+    "quote": "included in health benefits",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00366",
+    "doc_id": "2017_industry_improvement_0583",
+    "start": 0,
+    "end": 51,
+    "quote": "Train line managers to handle it, and have guidelin",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00367",
+    "doc_id": "2017_industry_improvement_0586",
+    "start": 0,
+    "end": 59,
+    "quote": "Provide additional resources and avenues for accessing ment",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00368",
+    "doc_id": "2017_industry_improvement_0590",
+    "start": 0,
+    "end": 40,
+    "quote": "awareness of the normalcy of it, and mor",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00369",
+    "doc_id": "2017_industry_improvement_0595",
+    "start": 4,
+    "end": 64,
+    "quote": "have to reverse the stigma, let people know their jobs aren'",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00370",
+    "doc_id": "2017_industry_improvement_0597",
+    "start": 0,
+    "end": 60,
+    "quote": "discuss options in healthcare plans, more discussion about s",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00371",
+    "doc_id": "2017_industry_improvement_0598",
+    "start": 351,
+    "end": 411,
+    "quote": "m alcohol, or speak openly about their struggles with it. Ad",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00372",
+    "doc_id": "2017_industry_improvement_0599",
+    "start": 26,
+    "end": 52,
+    "quote": "acy and clear about policy",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00373",
+    "doc_id": "2017_industry_improvement_0601",
+    "start": 196,
+    "end": 225,
+    "quote": "siness and specific managers.",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00374",
+    "doc_id": "2017_industry_improvement_0602",
+    "start": 0,
+    "end": 59,
+    "quote": "Allow more flexible working hours. Stop focusing on working",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00375",
+    "doc_id": "2017_industry_improvement_0605",
+    "start": 0,
+    "end": 40,
+    "quote": "More open communication about the issue.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00376",
+    "doc_id": "2017_industry_improvement_0608",
+    "start": 42,
+    "end": 73,
+    "quote": "e been open and not stigmatized",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00377",
+    "doc_id": "2017_industry_improvement_0610",
+    "start": 0,
+    "end": 39,
+    "quote": "Awareness. Especially in small shops or",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00378",
+    "doc_id": "2017_industry_improvement_0612",
+    "start": 0,
+    "end": 60,
+    "quote": "Accept that we're all actually humans and that's ok. Don't f",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00379",
+    "doc_id": "2017_industry_improvement_0613",
+    "start": 0,
+    "end": 60,
+    "quote": "Become more acceptable of it, such as explicitly allowing si",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00380",
+    "doc_id": "2017_industry_improvement_0614",
+    "start": 216,
+    "end": 276,
+    "quote": "n open and friendly policy about staying home from work with",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00381",
+    "doc_id": "2017_industry_improvement_0615",
+    "start": 0,
+    "end": 59,
+    "quote": "Eliminate use of the phrase “burnout” and discuss symptoms.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00382",
+    "doc_id": "2017_industry_improvement_0616",
+    "start": 0,
+    "end": 60,
+    "quote": "I think it's still not talked about in a way that's supporti",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00383",
+    "doc_id": "2017_industry_improvement_0617",
+    "start": 78,
+    "end": 138,
+    "quote": "ental health issue. Educate employees about how to handle co",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00384",
+    "doc_id": "2017_industry_improvement_0619",
+    "start": 122,
+    "end": 148,
+    "quote": "ort and help remove stigma",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00385",
+    "doc_id": "2017_industry_improvement_0621",
+    "start": 0,
+    "end": 53,
+    "quote": "Change culture of extremes, seek balance, flexibility",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00386",
+    "doc_id": "2017_industry_improvement_0622",
+    "start": 0,
+    "end": 59,
+    "quote": "\\- too much focus on individualism which leads to isolation",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00387",
+    "doc_id": "2017_industry_improvement_0624",
+    "start": 33,
+    "end": 92,
+    "quote": "nagement chain talk openly about their mental health issues",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00388",
+    "doc_id": "2017_industry_improvement_0627",
+    "start": 0,
+    "end": 60,
+    "quote": "The majority of the tech industry only pays lip service to t",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00389",
+    "doc_id": "2017_industry_improvement_0629",
+    "start": 0,
+    "end": 52,
+    "quote": "Normalize mental health issues and support for them.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00390",
+    "doc_id": "2017_industry_improvement_0630",
+    "start": 0,
+    "end": 59,
+    "quote": "I think there is a great deal of pressure to work 60+ hours",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00391",
+    "doc_id": "2017_industry_improvement_0631",
+    "start": 19,
+    "end": 79,
+    "quote": "nt where it's OK to talk about it and get help without the f",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00392",
+    "doc_id": "2017_industry_improvement_0632",
+    "start": 0,
+    "end": 59,
+    "quote": "Stop being such fucking assholes, learn something about the",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00393",
+    "doc_id": "2017_industry_improvement_0633",
+    "start": 26,
+    "end": 86,
+    "quote": "rage in health-care benefits, discourage overworking, encour",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00394",
+    "doc_id": "2017_industry_improvement_0635",
+    "start": 0,
+    "end": 60,
+    "quote": "Previous employer had a psychologist come in once a week and",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00395",
+    "doc_id": "2017_industry_improvement_0636",
+    "start": 0,
+    "end": 46,
+    "quote": "Reduce stigma, stop glorifying overwork, treat",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00396",
+    "doc_id": "2017_industry_improvement_0637",
+    "start": 0,
+    "end": 47,
+    "quote": "Better awareness culture-wise. Admins letting e",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00397",
+    "doc_id": "2017_industry_improvement_0639",
+    "start": 0,
+    "end": 60,
+    "quote": "Follow the principles of compassionate coding. Stop promotin",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00398",
+    "doc_id": "2017_industry_improvement_0640",
+    "start": 47,
+    "end": 107,
+    "quote": "lth.  Removing that stigma would improve access and acceptan",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00399",
+    "doc_id": "2017_industry_improvement_0641",
+    "start": 0,
+    "end": 60,
+    "quote": "I'm not sure -- at a certain point it seems like it's an unf",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00400",
+    "doc_id": "2017_industry_improvement_0643",
+    "start": 0,
+    "end": 51,
+    "quote": "Raise more awareness, create an environment where o",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00401",
+    "doc_id": "2017_industry_improvement_0647",
+    "start": 0,
+    "end": 60,
+    "quote": "More pressure on employers to offer support and guidelines f",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00402",
+    "doc_id": "2017_industry_improvement_0649",
+    "start": 14,
+    "end": 73,
+    "quote": "lk openly about the benefits of mental and physical health.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00403",
+    "doc_id": "2017_industry_improvement_0649",
+    "start": 0,
+    "end": 40,
+    "quote": "Boss should talk openly about the benefi",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00404",
+    "doc_id": "2017_industry_improvement_0650",
+    "start": 36,
+    "end": 63,
+    "quote": "ervices. Remove the stigma.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00405",
+    "doc_id": "2017_industry_improvement_0650",
+    "start": 0,
+    "end": 40,
+    "quote": "Talk about it more. Offer wellness servi",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00406",
+    "doc_id": "2017_industry_improvement_0653",
+    "start": 0,
+    "end": 40,
+    "quote": "Talk about it. Make sure folks know thei",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00407",
+    "doc_id": "2017_industry_improvement_0656",
+    "start": 72,
+    "end": 99,
+    "quote": "eat it as less of a stigma.",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00408",
+    "doc_id": "2017_industry_improvement_0657",
+    "start": 0,
+    "end": 60,
+    "quote": "improve the openness and acceptance of those with mental hea",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00409",
+    "doc_id": "2017_industry_improvement_0659",
+    "start": 96,
+    "end": 155,
+    "quote": "what mental health benefits the company provides and encour",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00410",
+    "doc_id": "2017_industry_improvement_0660",
+    "start": 0,
+    "end": 44,
+    "quote": "More awareness that mental health issues are",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00411",
+    "doc_id": "2017_industry_improvement_0663",
+    "start": 19,
+    "end": 78,
+    "quote": "we've done, mental awareness wise, has been led by one awes",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00412",
+    "doc_id": "2017_industry_improvement_0665",
+    "start": 12,
+    "end": 72,
+    "quote": "hould all talk more openly about mental health.  That also r",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00413",
+    "doc_id": "2017_industry_improvement_0666",
+    "start": 0,
+    "end": 47,
+    "quote": "Ensure insurance provides coverage, be flexible",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00414",
+    "doc_id": "2017_industry_improvement_0670",
+    "start": 0,
+    "end": 60,
+    "quote": "I really don't know. Just acknowledge the elephant in the ro",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00415",
+    "doc_id": "2017_industry_improvement_0671",
+    "start": 21,
+    "end": 81,
+    "quote": "hat would avoid the stigma of mental health disorders. We ar",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00416",
+    "doc_id": "2017_industry_improvement_0672",
+    "start": 44,
+    "end": 74,
+    "quote": "able and covered by insurance.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00417",
+    "doc_id": "2017_industry_improvement_0673",
+    "start": 0,
+    "end": 60,
+    "quote": "A better focus on putting all employees into a position to s",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00418",
+    "doc_id": "2017_industry_improvement_0677",
+    "start": 29,
+    "end": 89,
+    "quote": "oviding enough paid leave and time for things that aren't wo",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00419",
+    "doc_id": "2017_industry_improvement_0679",
+    "start": 0,
+    "end": 56,
+    "quote": "OSMI should be have resources specific to UK industry :)",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00420",
+    "doc_id": "2017_industry_improvement_0684",
+    "start": 0,
+    "end": 42,
+    "quote": "Remove the stigma of just talking about it",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00421",
+    "doc_id": "2017_industry_improvement_0686",
+    "start": 0,
+    "end": 56,
+    "quote": "Provide a lot of resources up front (upon hire) and then",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00422",
+    "doc_id": "2017_industry_improvement_0687",
+    "start": 0,
+    "end": 60,
+    "quote": "It seems that almost every dev I met had a burnout or depres",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00423",
+    "doc_id": "2017_industry_improvement_0688",
+    "start": 0,
+    "end": 60,
+    "quote": "Cut out the [achievement, bro, toxic masculine] culture. Ack",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00424",
+    "doc_id": "2017_industry_improvement_0690",
+    "start": 0,
+    "end": 60,
+    "quote": "In general I think most of the tech industry places work ahe",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00425",
+    "doc_id": "2017_industry_improvement_0691",
+    "start": 153,
+    "end": 212,
+    "quote": "ntal health issues, training for managers / leaders so they",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00426",
+    "doc_id": "2017_industry_improvement_0691",
+    "start": 19,
+    "end": 79,
+    "quote": "ovide mental health benefits, clear guidelines around how th",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00427",
+    "doc_id": "2017_industry_improvement_0691",
+    "start": 166,
+    "end": 225,
+    "quote": "ssues, training for managers / leaders so they are aware of",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00428",
+    "doc_id": "2017_industry_improvement_0692",
+    "start": 21,
+    "end": 81,
+    "quote": "ould be standard in benefits. Flexibility in schedule and re",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00429",
+    "doc_id": "2017_industry_improvement_0693",
+    "start": 19,
+    "end": 78,
+    "quote": "it exists. Second, educate people so they understand that a",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00430",
+    "doc_id": "2017_industry_improvement_0694",
+    "start": 0,
+    "end": 60,
+    "quote": "I think the tech industry is better than many other industri",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00431",
+    "doc_id": "2017_industry_improvement_0695",
+    "start": 0,
+    "end": 60,
+    "quote": "I don't think is an issue from the tech industry in general,",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00432",
+    "doc_id": "2017_industry_improvement_0699",
+    "start": 1,
+    "end": 61,
+    "quote": "mployers need to be aware of mental health issues and how co",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00433",
+    "doc_id": "2017_industry_improvement_0700",
+    "start": 0,
+    "end": 45,
+    "quote": "Don't expect excessive effort as the baseline",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00434",
+    "doc_id": "2017_industry_improvement_0701",
+    "start": 0,
+    "end": 50,
+    "quote": "They want to be well intent to keep their employes",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00435",
+    "doc_id": "2017_industry_improvement_0702",
+    "start": 0,
+    "end": 60,
+    "quote": "I think the industry learned that mental health should be ta",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00436",
+    "doc_id": "2017_industry_improvement_0704",
+    "start": 251,
+    "end": 311,
+    "quote": "needed, continue to educate employees on how to utilize thei",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00437",
+    "doc_id": "2017_industry_improvement_0704",
+    "start": 392,
+    "end": 451,
+    "quote": "issues, and provide resources to employees to seek help for",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00438",
+    "doc_id": "2017_industry_improvement_0708",
+    "start": 0,
+    "end": 60,
+    "quote": "More open discussion, more time flexibility, less hectic wor",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00439",
+    "doc_id": "2017_industry_improvement_0709",
+    "start": 0,
+    "end": 47,
+    "quote": "Make it clear that there are options available.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00440",
+    "doc_id": "2017_industry_improvement_0710",
+    "start": 80,
+    "end": 139,
+    "quote": "for evaluation and coverage made clear early in a new role.",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00441",
+    "doc_id": "2017_industry_improvement_0713",
+    "start": 0,
+    "end": 60,
+    "quote": "Industry thinks that the brain is something that a person ca",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00442",
+    "doc_id": "2017_industry_improvement_0714",
+    "start": 0,
+    "end": 45,
+    "quote": "Openness about options and financial support.",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00443",
+    "doc_id": "2017_industry_improvement_0716",
+    "start": 31,
+    "end": 90,
+    "quote": "think there's some awareness that a lot of us have \"social\"",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00444",
+    "doc_id": "2017_industry_improvement_0716",
+    "start": 453,
+    "end": 512,
+    "quote": "nection to relevant resources were lacking from management,",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00445",
+    "doc_id": "2017_industry_improvement_0717",
+    "start": 0,
+    "end": 60,
+    "quote": "Prevent burnout. Seriously reprimand or give negative reputa",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00446",
+    "doc_id": "2017_industry_improvement_0720",
+    "start": 0,
+    "end": 60,
+    "quote": "many companies have a culture of output with little to no co",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00447",
+    "doc_id": "2017_industry_improvement_0723",
+    "start": 0,
+    "end": 40,
+    "quote": "Educating team members to understand how",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00448",
+    "doc_id": "2017_industry_improvement_0723",
+    "start": 215,
+    "end": 261,
+    "quote": "g from home, taking leave, flexing time, etc.)",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00449",
+    "doc_id": "2017_industry_improvement_0724",
+    "start": 0,
+    "end": 47,
+    "quote": "Better coverage, allow remote work no questions",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00450",
+    "doc_id": "2017_industry_improvement_0728",
+    "start": 0,
+    "end": 60,
+    "quote": "Be a bit more active in their support. I think most places w",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00451",
+    "doc_id": "2017_industry_improvement_0730",
+    "start": 44,
+    "end": 103,
+    "quote": "an issue worthy of accommodation without documentation. One",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00452",
+    "doc_id": "2017_industry_improvement_0731",
+    "start": 0,
+    "end": 59,
+    "quote": "Weekly counseling. Motivational speech. Family get together",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00453",
+    "doc_id": "2017_industry_improvement_0732",
+    "start": 0,
+    "end": 56,
+    "quote": "I think raising awareness and showing employers that men",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00454",
+    "doc_id": "2017_industry_improvement_0734",
+    "start": 0,
+    "end": 40,
+    "quote": "Talk about it more. Emphasize mental hea",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00455",
+    "doc_id": "2017_industry_improvement_0735",
+    "start": 0,
+    "end": 40,
+    "quote": "Awareness, sick days ok for mental healt",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00456",
+    "doc_id": "2017_industry_improvement_0737",
+    "start": 0,
+    "end": 40,
+    "quote": "TALK ABOUT IT. Learn to talk about menta",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00457",
+    "doc_id": "2017_industry_improvement_0738",
+    "start": 31,
+    "end": 91,
+    "quote": "ts without blame or shame. Publicize the resources available",
+    "codes": [
+      "stigma"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00458",
+    "doc_id": "2017_industry_improvement_0738",
+    "start": 52,
+    "end": 112,
+    "quote": "hame. Publicize the resources available, like employee assis",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00459",
+    "doc_id": "2017_industry_improvement_0741",
+    "start": 0,
+    "end": 60,
+    "quote": "Try to remove the stigms around discussing such things and s",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00460",
+    "doc_id": "2017_industry_improvement_0744",
+    "start": 0,
+    "end": 59,
+    "quote": "My belief based on managerial observations is that the tech",
+    "codes": [
+      "leadership_openness"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00461",
+    "doc_id": "2017_industry_improvement_0745",
+    "start": 51,
+    "end": 111,
+    "quote": "ink the more we can educate others about mental health issue",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00462",
+    "doc_id": "2017_industry_improvement_0748",
+    "start": 0,
+    "end": 59,
+    "quote": "Stop focusing on Rockstars and making it impossible to take",
+    "codes": [
+      "uncategorised"
+    ],
+    "coder": "llm",
+    "confidence": 0.2,
+    "rationale": "MOCK fallback"
+  },
+  {
+    "segment_id": "SEG00463",
+    "doc_id": "2017_industry_improvement_0749",
+    "start": 0,
+    "end": 48,
+    "quote": "Be more educated that mental health issues are c",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00464",
+    "doc_id": "2017_industry_improvement_0749",
+    "start": 182,
+    "end": 242,
+    "quote": "when employees need accommodations to maintain good mental h",
+    "codes": [
+      "policy_change"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00465",
+    "doc_id": "2017_industry_improvement_0751",
+    "start": 14,
+    "end": 74,
+    "quote": "al health first aid training in additional to physical first",
+    "codes": [
+      "training_education"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  },
+  {
+    "segment_id": "SEG00466",
+    "doc_id": "2017_industry_improvement_0752",
+    "start": 0,
+    "end": 50,
+    "quote": "Openness, resources, concessions, flexibility when",
+    "codes": [
+      "resources_benefits"
+    ],
+    "coder": "llm",
+    "confidence": 0.5,
+    "rationale": "MOCK keyword match"
+  }
+]

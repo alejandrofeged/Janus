@@ -1,0 +1,7 @@
+[
+  {"segment_id": "S001", "doc_id": "R001", "quote": "I worry that admitting I struggle will ruin my promotion chances.", "codes": ["promotion_concern"], "coder": "hybrid", "confidence": 0.95},
+  {"segment_id": "S002", "doc_id": "R002", "quote": "I'd rather talk to my peers—managers tend to dismiss mental health concerns.", "codes": ["peer_preference", "management_taboo"], "coder": "hybrid", "confidence": 0.9},
+  {"segment_id": "S003", "doc_id": "R003", "quote": "There's stigma around mental illness, so I keep quiet.", "codes": ["stigma"], "coder": "hybrid", "confidence": 0.95},
+  {"segment_id": "S004", "doc_id": "R004", "quote": "They never mention mental health resources even when asked.", "codes": ["lack_of_resources"], "coder": "hybrid", "confidence": 0.9},
+  {"segment_id": "S005", "doc_id": "R005", "quote": "My boss treats mental health like a taboo, not something for casual talk.", "codes": ["management_taboo"], "coder": "hybrid", "confidence": 0.9}
+]

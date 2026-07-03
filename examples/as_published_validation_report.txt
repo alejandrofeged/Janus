@@ -1,0 +1,26 @@
+EXPORT: BLOCKED
+===============
+[FAIL] schema_conformance
+    - coded_segment[0]: <root>: 'start' is a required property
+    - coded_segment[0]: <root>: 'end' is a required property
+    - coded_segment[1]: <root>: 'start' is a required property
+    - coded_segment[1]: <root>: 'end' is a required property
+    - coded_segment[2]: <root>: 'start' is a required property
+    - coded_segment[2]: <root>: 'end' is a required property
+    - coded_segment[3]: <root>: 'start' is a required property
+    - coded_segment[3]: <root>: 'end' is a required property
+    - coded_segment[4]: <root>: 'start' is a required property
+    - coded_segment[4]: <root>: 'end' is a required property
+[FAIL] privacy
+    - pii_redaction_report is missing
+[PASS] coding
+[PASS] traceability
+    - AMBIGUITY: codes are referenced by label, not code_id; the normative schemas do not pin a canonical key. Recommend enforcing code_id references.
+[PASS] claim_evidence_contract
+[PASS] adversarial
+[FAIL] reference
+    - reference_report is missing
+[FAIL] disclosure
+    - AI-use disclosure is absent
+
+4/8 gates passed

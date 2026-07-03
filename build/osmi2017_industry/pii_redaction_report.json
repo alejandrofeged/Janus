@@ -1,0 +1,56 @@
+{
+  "run_id": "PII_2017_industry_improvement",
+  "docs_scanned": 397,
+  "pii_hits": [
+    {
+      "doc_id": "2017_industry_improvement_0045",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_industry_improvement_0054",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_industry_improvement_0204",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_industry_improvement_0241",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_industry_improvement_0272",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_industry_improvement_0303",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_industry_improvement_0351",
+      "type": "possible_name",
+      "count": 2
+    },
+    {
+      "doc_id": "2017_industry_improvement_0551",
+      "type": "possible_name",
+      "count": 1
+    },
+    {
+      "doc_id": "2017_industry_improvement_0576",
+      "type": "possible_name",
+      "count": 1
+    }
+  ],
+  "actions": [
+    "No email/phone/url identifiers detected in selected field",
+    "Redacted 1 human-confirmed name(s) flagged by heuristic",
+    "9 documents flagged for manual name review (advisory)"
+  ]
+}
