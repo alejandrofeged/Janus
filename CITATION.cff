@@ -1,25 +1,15 @@
 cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
 title: "janus-validator: an enforceable reference implementation of the JANUS quality gates"
-message: "If you use this software, please cite it using these metadata."
 type: software
 authors:
-  - family-names: "Feged-Rivadeneira"
-    given-names: "Alejandro"
-    orcid: "https://orcid.org/0000-0001-8649-4213"
-    affiliation: "Tecnológico de Monterrey"
+  - family-names: Feged-Rivadeneira
+    given-names: Alejandro
+    orcid: https://orcid.org/0000-0001-8649-4213
+    affiliation: Tecnológico de Monterrey
+version: v0.1.01
+doi: 10.5281/zenodo.21170613
+date-released: 2026-07-03
 license: CC-BY-4.0
-repository-code: "https://github.com/USERNAME/janus-validator"
-abstract: >-
-  An enforceable reference implementation of the JANUS framework for auditable,
-  LLM-assisted qualitative analysis: quality gates, a claim-evidence contract,
-  reliability metrics, and a seeded-error ablation harness, released with schemas,
-  worked-example artefacts, ingestion and coding pipelines, and a benchmark harness.
-keywords:
-  - reproducible research
-  - research software
-  - provenance
-  - qualitative methods
-  - large language models
-  - FAIR
-version: 0.1.0
-date-released: "2026-07-03"
+repository-code: https://github.com/alejandrofeged/Janus
+url: https://github.com/alejandrofeged/Janus
