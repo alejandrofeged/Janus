@@ -53,6 +53,9 @@ The language-model calls require an API key in the environment (`OPENAI_API_KEY`
 ## Methodology
 The pipeline proceeds through gated stages: input preparation and a privacy gate; first-pass LLM coding with human validation; archetype and metaphor synthesis with mandatory segment-level evidence links; adversarial review; manuscript production with a reference report and AI-use disclosure; and provenance packaging as FAIR digital objects. Reliability is measured with chance-corrected agreement (Cohen's kappa, with Krippendorff's alpha as a cross-check) against the human gold standard on the held-out test passages. The seeded-error ablation injects known defects into an export-ready bundle and records whether the gates flip the export decision to blocked with enforcement enabled versus disabled. Full detail is in the paper's Materials and methods.
 
+## JANUS in operation
+The same contract governs a non-qualitative setting: public situation reports from an operational wildfire and flood early warning model. Every figure traces to a model run and its configuration, every report ends with binding falsifiable tests, and the scoring, retractions and corrections are published. See [capybara-ews](https://github.com/alejandrofeged/capybara-ews).
+
 ## Citation
 If you use this software or data, please cite the paper and the archived release:
 - Feged-Rivadeneira, A. *JANUS: An Enforceable, Auditable Reference Implementation for Large Language Model–Assisted Qualitative Analysis.* (Under review, PeerJ Computer Science.)
