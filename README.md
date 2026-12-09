@@ -1,5 +1,7 @@
 # JANUS: an enforceable, auditable reference implementation for LLM-assisted qualitative analysis
 
+**Paper.** The current manuscript is [`paper/janus_peerj.pdf`](paper/janus_peerj.pdf), with its LaTeX source in [`paper/`](paper/). It supersedes the earlier conceptual preprint on Research Square ([10.21203/rs.3.rs-7580516/v1](https://doi.org/10.21203/rs.3.rs-7580516/v1)).
+
 ## Title
 **janus-validator** — the reference implementation, schemas, pipelines, and evaluation harness for the JANUS framework for auditable, large-language-model (LLM)-assisted qualitative analysis and manuscript production.
 
