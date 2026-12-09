@@ -9,6 +9,7 @@ human-plus-LLM stage downstream.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -16,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 
 LICENSE = "CC BY-SA 4.0"  # OSMI official license; corrects the paper's 'CC BY 4.0'
-SOURCE = "OSMI Mental Health in Tech Survey 2017 (osmhhelp.org/research.html)"
+SOURCE = "OSMI Mental Health in Tech Survey 2017 (osmihelp.org/research.html)"
 
 # Free-text fields, keyed by a short field_id. Chosen for narrative density.
 FIELDS = {
@@ -37,9 +38,33 @@ PII_PATTERNS = {
 
 MIN_CHARS = 40  # drop responses too short to code meaningfully
 
-# Names confirmed by human PII review (advisory heuristic -> confirmed identifier).
-# Redacted and recorded as an action, per the JANUS privacy gate.
-CONFIRMED_NAMES = ["Gregg Bauges"]
+# Names confirmed by human PII review (advisory heuristic -> confirmed identifier),
+# stored only as SHA-256 digests so that the redaction step does not publish the
+# identifier it removes. Candidates are the "possible_name" matches; a match is
+# replaced with [NAME] when its digest is listed here. Redacted and recorded as an
+# action, per the JANUS privacy gate.
+CONFIRMED_NAME_SHA256 = {
+    "ac489fa5a09de28b0157a302958d8aaf4c68694c0273764d8c4d6207254bd78e",
+}
+
+
+def _sha256(s: str) -> str:
+    return hashlib.sha256(s.encode("utf-8")).hexdigest()
+
+
+def redact_confirmed_names(text: str) -> tuple[str, int]:
+    """Replace human-confirmed names with [NAME]; return the text and the number
+    of distinct confirmed names found in it."""
+    found: set[str] = set()
+
+    def _sub(m: re.Match) -> str:
+        digest = _sha256(m.group(0))
+        if digest in CONFIRMED_NAME_SHA256:
+            found.add(digest)
+            return "[NAME]"
+        return m.group(0)
+
+    return PII_PATTERNS["possible_name"].sub(_sub, text), len(found)
 
 
 def scan_pii(text: str) -> dict[str, int]:
@@ -80,10 +105,8 @@ def build(csv_path: str, field_id: str, out_dir: str) -> None:
         # possible_name is advisory only; email/phone/url trigger redaction
         redactable = {k: v for k, v in hits.items() if k in {"email", "phone", "url"}}
         stored = redact(text) if redactable else text
-        for name in CONFIRMED_NAMES:
-            if name in stored:
-                stored = stored.replace(name, "[NAME]")
-                names_redacted += 1
+        stored, n_names = redact_confirmed_names(stored)
+        names_redacted += n_names
         if redactable:
             actions_needed += 1
         if hits:
