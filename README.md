@@ -1,11 +1,11 @@
 <p align="center"><img src="assets/banner.svg" alt="JANUS: enforceable, auditable LLM-assisted research" width="100%"></p>
 
 <p align="center">
-<a href="paper/janus_peerj.pdf"><img src="https://img.shields.io/badge/status-manuscript-2E3A59?style=flat-square" alt="status: manuscript"></a>
-<a href="https://doi.org/10.5281/zenodo.21170613"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21170613-2E3A59?style=flat-square" alt="Zenodo DOI 10.5281/zenodo.21170613"></a>
-<a href="https://doi.org/10.21203/rs.3.rs-7580516/v1"><img src="https://img.shields.io/badge/preprint-10.21203%2Frs.3.rs--7580516%2Fv1-2E3A59?style=flat-square" alt="Research Square preprint 10.21203/rs.3.rs-7580516/v1"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-2E3A59?style=flat-square" alt="license: CC BY 4.0"></a>
-<img src="https://img.shields.io/badge/python-3.10%2B-2E3A59?style=flat-square" alt="python 3.10+">
+<a href="paper/janus_peerj.pdf"><img src="https://img.shields.io/badge/status-manuscript-000000?style=flat-square" alt="status: manuscript"></a>
+<a href="https://doi.org/10.5281/zenodo.21170613"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21170613-000000?style=flat-square" alt="Zenodo DOI 10.5281/zenodo.21170613"></a>
+<a href="https://doi.org/10.21203/rs.3.rs-7580516/v1"><img src="https://img.shields.io/badge/preprint-10.21203%2Frs.3.rs--7580516%2Fv1-000000?style=flat-square" alt="Research Square preprint 10.21203/rs.3.rs-7580516/v1"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-000000?style=flat-square" alt="license: CC BY 4.0"></a>
+<img src="https://img.shields.io/badge/python-3.10%2B-000000?style=flat-square" alt="python 3.10+">
 </p>
 
 JANUS is a protocol for using large language models (LLMs) in qualitative research without losing the audit trail, and this repository turns that protocol into code. A validator reads a bundle of analysis artefacts, runs eight checks, and allows export only when all eight pass; otherwise the command exits non-zero, so the same rules can block a continuous-integration pipeline. The contribution is the enforceable audit layer around coding, not the accuracy of LLM coding itself, which prior work established and which is reproduced here rather than claimed.
@@ -214,3 +214,6 @@ A machine-readable citation is in [`CITATION.cff`](CITATION.cff).
 
 - **License.** The repository is released under CC BY 4.0 ([`LICENSE`](LICENSE); `pyproject.toml` and `CITATION.cff` say the same). Third-party corpora keep their own licences: OSMI under CC BY-SA 4.0, which also covers the derived corpora in `build/osmi2017_*`; the Dunivin gold standard under the terms of its original release (not redistributed here).
 - **Contributing.** Issues and pull requests are welcome. Run `pytest -q` before submitting, keep changes covered by tests, and ship any new artefact type with its JSON Schema and a gate test, so the claim-evidence contract stays enforceable.
+
+<p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
+<p align="center">Part of <a href="https://github.com/alejandrofeged">github.com/alejandrofeged</a> · <a href="https://alejandrofeged.netlify.app/">alejandrofeged.netlify.app</a></p>
